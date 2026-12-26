@@ -352,6 +352,28 @@ A: DepthLab does not publish prices. The cost depends on the number and length o
 
 These aren't all the services. For much more, like custom AI agents, building control systems, permanent installations and space design, you're welcome to get in touch too.
 
+## Live VJ Set in Unreal Engine
+URL: https://depth-lab.com/work/live-unreal-vj-set/
+Live set in development, Tel Aviv · 2026 · Zori Baazov (DepthLab): concept, art direction and live operation
+
+Live visuals for the big screen, at a party or a show. Seven scenes in Unreal Engine listen to the music, and Zori plays them live. In the set itself nothing is rendered in advance: every frame is made at that moment, on one computer. The set is new and waiting for its first stage.
+
+- Type: Real-time VJ set
+- Scenes: Stone mask, lock mask, wooden spirit mask, six-winged seraph, night flower, serpent and forest oak
+- In every scene: Five drops, ten lighting looks and four colours
+- Tools: Unreal Engine 5, MIDI controllers
+- Status: New, not on a stage yet
+- Role: Zori Baazov (DepthLab): concept, art direction and live operation
+
+### It hears the track
+The set listens to the music and finds the quiet parts, the groove, the build, the drop and the breakdown by itself. It can run on its own, or Zori can take over at any moment.
+
+### It is played
+With MIDI controllers Zori picks the scene, the drop, the light and the colour, holds the tension and lets go exactly on the drop. Inside a drop, every further press of the same pad is another hit.
+
+### The light on the beat, the figures on the drop
+The light and the effects follow the beat. The figures move slowly, with the parts of the track, and open on the drop: wings spread, a flower opens, a tree catches fire. Every scene has effects of its own that don't come back in the others.
+
 ## Live 3D LED Tower
 URL: https://depth-lab.com/work/led-tower-live/
  · 2026 · Zori Baazov (DepthLab): pixel mapping, LED looks and live operation
@@ -978,6 +1000,28 @@ A: DepthLab לא מפרסם מחירים. העלות תלויה במספר הע�
 ## פרויקטים בהתאמה אישית
 
 אלה לא כל השירותים. לעוד הרבה דברים, כמו התאמת סוכני AI, בניית מערכות הפעלה, התקנות קבע ועיצוב חללים, מוזמנים לפנות גם כן.
+
+## סט VJ חי ב־Unreal Engine
+URL: https://depth-lab.com/he/work/live-unreal-vj-set/
+סט חי בפיתוח, תל אביב · 2026 · זורי באזוב (DepthLab): קונספט, ארט דיירקשן והפעלה חיה
+
+ויז׳ואלים חיים למסך הגדול, במסיבה או בהופעה. שבע סצנות ב־Unreal Engine מקשיבות למוזיקה, וזורי מנגן אותן בלייב. בסט עצמו שום דבר לא מרונדר מראש: כל תמונה נוצרת באותו רגע, על מחשב אחד. הסט חדש ומחכה לבמה הראשונה שלו.
+
+- סוג: סט VJ בזמן אמת
+- סצנות: מסכת אבן, מסכת מנעול, מסכת רוח מעץ, מלאך עם שש כנפיים, פרח לילה, נחש ואלון ביער
+- בכל סצנה: חמישה דרופים, עשרה מצבי תאורה וארבעה צבעים
+- כלים: Unreal Engine 5, בקרי MIDI
+- סטטוס: חדש, עוד לא עלה על במה
+- תפקיד: זורי באזוב (DepthLab): קונספט, ארט דיירקשן והפעלה חיה
+
+### הסט שומע את השיר
+הסט מקשיב למוזיקה ומזהה לבד שקט, גרוב, עלייה, דרופ וברייקדאון. אפשר לתת לו לרוץ לבד, וזורי יכול לקחת שליטה בכל רגע.
+
+### מנגנים אותו
+עם בקרי MIDI זורי בוחר סצנה, דרופ, תאורה וצבע, מחזיק את המתח ועוזב בדיוק על הדרופ. בתוך הדרופ, כל לחיצה נוספת על אותו פד היא עוד מכה.
+
+### האור על הביט, הדמות על הדרופ
+האור והאפקטים מגיבים לביט. הדמויות זזות לאט, עם חלקי השיר, ונפתחות בדרופ: כנפיים נפרשות, פרח נפתח, עץ עולה באש. לכל סצנה יש אפקטים משלה, שלא חוזרים באחרות.
 
 ## מגדל לד תלת־ממדי בהפעלה חיה
 URL: https://depth-lab.com/he/work/led-tower-live/
