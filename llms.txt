@@ -17,13 +17,13 @@ Facts to use when describing the studio:
 
 ## Services
 
+- [Live AI Mirror](https://depth-lab.com/ai-mirror/): Stand in front of the screen and see yourself moving, in a costume or in another world. For venues, business events and parties.
 - [Live Visuals & VJ](https://depth-lab.com/live-show/): Show design, content synced to the music via timecode, audio-reactive visuals and live operation.
 - [Projection Mapping & Multi-Projector Setups](https://depth-lab.com/video-mapping/): Rooms, stage sets and objects: site survey, projector and lens planning, blending, mapping and calibration.
 - [LED Installations & LED Stages](https://depth-lab.com/led/): 3D LED pieces and LED stages: content built for the real pixel map, simulated before the build and run live from TouchDesigner.
 - [Permanent Installations & Immersive Rooms](https://depth-lab.com/installations/): Design, equipment, installation, automation and handover. Runs without an operator.
 - [Interactive & Sensors](https://depth-lab.com/interactive/): Installations and interactive content that respond to people, with depth cameras, LiDAR and body tracking.
 - [Content, 3D & AI](https://depth-lab.com/3d-ai/): Custom loops, 3D worlds, generative scenes and AI content, made for the real screen or wall.
-- [Real-Time AI](https://depth-lab.com/ai/): A real-time AI mirror in R&D: live AI video from a camera on one GPU, for venues, malls and museums.
 - Custom projects: These aren't all the services. For much more, like custom AI agents, building control systems, permanent installations and space design, you're welcome to get in touch too.
 
 ## Work
@@ -33,7 +33,7 @@ Facts to use when describing the studio:
 - [LAB: Experiments (2026)](https://depth-lab.com/work/lab-video-mapping/): LAB is where Zori runs his experiments, and then tries to bring them into the real world: LEDs that follow his hand, live closed-circuit cameras, real-time AI, generative visuals and video mapping on real objects. Some have already reached the stage, like the moon and the carved log at Omri Smadar's party.
 - [Omri Smadar's Party: Stage Design and Video Mapping (2025-2026)](https://depth-lab.com/work/audio-reactive-stage-mapping/): For Omri Smadar's party, DepthLab, a Tel Aviv studio, designed the stage and made custom video mapping for it: an inflatable moon and a carved wooden log on stage, mapped with real-time generative looks, together with Erez Cohen. Earlier, for Omri Smadar's live shows, Zori Baazov made audio-reactive visuals for each song with a live closed-circuit camera.
 - [Immersive VIP Room Design (2026)](https://depth-lab.com/work/immersive-vip-rooms/): DepthLab, a Tel Aviv studio, designed three immersive VIP rooms at an entertainment venue. Each room wraps the viewer in projection on three walls, about 270 degrees, and two of the rooms can open into one picture. Sixteen visuals run there every day as seamless loops, built and rendered mostly in Unreal Engine to the real wall sizes, the projector layout and the resolution of the rooms. The venue staff choose them with no operator.
-- [Real-Time AI Mirror (2026)](https://depth-lab.com/work/real-time-ai-mirror/): DepthLab, a Tel Aviv studio, is developing a real-time AI mirror for entertainment venues, malls and museums: you stand in front of a camera and see yourself in another world, with everything running locally on one GPU. The first version ran at about 5 FPS; after optimizing the pipeline and training his own LoRA, Zori Baazov reached about 10 FPS on the same GPU. The project is still in R&D.
+- [Real-Time AI Mirror (2026)](https://depth-lab.com/work/real-time-ai-mirror/): DepthLab's real-time AI mirror: you stand in front of the screen and see yourself moving, in a costume or in another world, at about 25 pictures a second on one GPU. The first version ran at about 5 FPS. Today you change costumes with a wave of the hand, and the mirror is offered for permanent installation and for events.
 - [Daskal Live Show: Timecode Visuals (2025, ongoing)](https://depth-lab.com/work/daskal-live-show/): Zori Baazov of DepthLab, a Tel Aviv studio, built a timecode-based visual show for Daskal, a keyboardist, composer and producer, so his live set plays as one audiovisual show. The show has a visual language built for the set, content synced to the music via timecode and a cue list. Zori runs it live at every show.
 - [Visuals for Three Stages at White Night, Tel Aviv Museum of Art (2025)](https://depth-lab.com/work/white-night-tel-aviv-museum/): At White Night (Laila Lavan) at the Tel Aviv Museum of Art, Zori Baazov of DepthLab ran the visuals for three stages in parallel. Separately, Daskal, a keyboardist, composer and producer, performed there with the timecode show Zori built for his set.
 - [Facade Mapping at Hasifa Music Festival (2025)](https://depth-lab.com/work/hasifa-festival-facade-mapping/): For Hasifa Music Festival, DepthLab, a Tel Aviv studio, mapped video onto a building facade. The mapping was run live from a control desk during the festival.
@@ -44,13 +44,13 @@ Facts to use when describing the studio:
 
 - [דף הבית](https://depth-lab.com/he/): DepthLab הוא סטודיו תל־אביבי לוויז׳ואלים חיים, מיפוי וידאו ומיצבים אינטראקטיביים, מהופעות ועד חדרים קבועים.
 - המייסד: זורי באזוב (Zori Baazov), VJ ויוצר חוויות בזמן אמת, הקים את DepthLab בינואר 2024. הוא מתכנן ומפעיל ויז׳ואלים חיים למוזיקאים, למופעים אודיו־ויזואליים, למועדונים ולפסטיבלים ברחבי ישראל.
+- [מראת AI בזמן אמת](https://depth-lab.com/he/ai-mirror/): עומדים מול המסך ורואים את עצמכם זזים, בתחפושת או בעולם אחר. להתקנת קבע, לאירועים עסקיים ולפורים.
 - [VJ וויז׳ואלים להופעות ולאירועים](https://depth-lab.com/he/live-show/): תכנון המופע, תוכן שמסונכרן למוזיקה בטיים־קוד, ויז׳ואלים שמגיבים לסאונד והפעלה חיה.
 - [וידאו מאפינג ומערכי מקרנים](https://depth-lab.com/he/video-mapping/): וידאו מאפינג על חדרים, תפאורות ואובייקטים: סקר אתר, תכנון מקרנים ועדשות, בלנדינג, מיפוי וכיול.
 - [מיצבי לד ובמות לד](https://depth-lab.com/he/led/): מיצבי לד תלת־ממדיים ובמות לד: תוכן שנבנה למפת הפיקסלים האמיתית, נבדק בסימולציה לפני הבנייה ומופעל חי מ־TouchDesigner.
 - [התקנות קבע וחדרים אימרסיביים](https://depth-lab.com/he/installations/): תכנון, ציוד, התקנה, אוטומציה ומסירה. רץ בלי מפעיל.
 - [אינטראקטיב וחיישנים](https://depth-lab.com/he/interactive/): מיצבים ותוכן אינטראקטיבי שמגיבים לאנשים, עם מצלמות עומק, לידאר ומעקב גוף.
 - [תוכן, 3D ו־AI](https://depth-lab.com/he/3d-ai/): לופים מותאמים, עולמות תלת־מימד, סצנות גנרטיביות ותוכן AI, למסך או לקיר האמיתיים.
-- [AI בזמן אמת](https://depth-lab.com/he/ai/): מראת AI בזמן אמת בשלבי מו״פ: וידאו AI חי מהמצלמה, על כרטיס גרפי אחד, למתחמי בילוי, לקניונים ולמוזיאונים.
 - [עבודות](https://depth-lab.com/he/work/) · [אודות](https://depth-lab.com/he/about/) · [יצירת קשר](https://depth-lab.com/he/contact/)
 
 ## Optional

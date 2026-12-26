@@ -27,8 +27,46 @@ Immersive projection rooms and permanent installations for entertainment venues,
 Related work: Immersive VIP Room Design (https://depth-lab.com/work/immersive-vip-rooms/)
 
 ### Museums, malls and brands
-Interactive installations with depth cameras, LiDAR and body tracking, and real-time AI installations, starting with the AI mirror in R&D. At Midburn, the people around Zori's LED cube became part of the visuals at night.
+Interactive installations with depth cameras, LiDAR and body tracking, and a live AI mirror for permanent installation and events. At Midburn, the people around Zori's LED cube became part of the visuals at night.
 Related work: LED Cube Installation at Midburn (https://depth-lab.com/work/midburn-led-cube/); Real-Time AI Mirror (https://depth-lab.com/work/real-time-ai-mirror/)
+
+## Live AI Mirror
+URL: https://depth-lab.com/ai-mirror/
+
+This is not a photo you wait for, and not an app. DepthLab's AI mirror is an interactive mirror: a screen with a camera that redraws you while you stand in front of it. You see yourself moving in a costume or inside another world, and you change costumes with a wave of the hand, without touching the screen.
+
+Q: What is an AI mirror?
+A: A screen with a camera that shows you live, but changed. An AI model redraws every camera picture about 25 times a second, so when you raise a hand, the figure in the mirror raises a hand. You can wear a costume without putting one on, or stand inside another world.
+
+Q: Can an AI mirror be installed permanently in a mall, a museum or an entertainment venue?
+A: Yes. It starts with a site survey, then we choose the screen and its place and build the costumes and worlds that suit your visitors. Immersive VIP rooms we designed already run every day without an operator. The mirror itself is a new product, and we are now looking for its first permanent home.
+
+Q: Can I book the AI mirror for a one-time event?
+A: Yes. For a conference, a launch, a Purim party or a private event we come, set it up, run it and take it down. Send the date, the place and the number of guests.
+
+Q: What happens to the camera pictures?
+A: It is a live mirror: the camera picture is shown on the screen and not saved, and the mirror does not recognise who you are. Anyone who does not want to appear simply does not step in front of it. With cloud processing the picture is sent to a remote computer only to be drawn, and we tell you in advance where it is. A clip to keep is a separate option, only for people who ask for it.
+
+Q: Does the mirror need internet?
+A: With cloud processing, yes, and the connection has to be stable. A permanent installation can run on a computer in your venue, and then the processing stays in the building.
+
+Q: How many people can use it?
+A: The mirror is built for one person at a time. At about a minute each, that is roughly 50 people an hour, including the changes. Everyone waiting can watch the screen.
+
+Q: Can you make costumes or a world for our brand?
+A: Yes. A costume or a world is built from a description and pictures, and tried on the mirror before the event or the installation.
+
+Q: Is it suitable for children?
+A: Children take part with their parents' consent. We choose in advance which costumes appear in the menu, to suit the age and the place, and before an event with many children we check the height of the screen and the camera together.
+
+Q: Can it use a screen or an LED wall we already have?
+A: Usually yes. The mirror works in portrait and in landscape. We need to check the size and height of the screen and where the camera can go.
+
+Q: Is it open source?
+A: The video model underneath is open for commercial use. The mirror itself, meaning the hand menu, the costumes, the speed and the synchronisation, was developed by DepthLab and is not open source. For you it means that with a computer in your venue you do not depend on an AI company that charges per use.
+
+Q: How much does an AI mirror cost?
+A: DepthLab does not publish prices. The price depends on whether it is one event or a permanent installation, the screen, the running time, and any costumes or worlds made for you. Tell us what you are planning and you will get a quote.
 
 ## Live Visuals & VJ
 URL: https://depth-lab.com/live-show/
@@ -185,9 +223,10 @@ DepthLab, a Tel Aviv studio, designs and builds immersive projection rooms and p
 - Installation, blending and calibration
 - Automated playback that venue staff run without an operator
 - Themed worlds for kids, teens and adults
+- A live AI mirror as a permanent installation
 
 ### Who it is for
-Immersive rooms suit entertainment venues, such as family entertainment centers, and malls, museums and brands that want a permanent immersive experience. In the VIP rooms DepthLab designed, more than a dozen themed worlds serve kids, teens and adults, and venue staff choose them without an operator. For the same kinds of spaces, the studio is also developing real-time AI installations, starting with an AI mirror that is still in R&D.
+Immersive rooms suit entertainment venues, such as family entertainment centers, and malls, museums and brands that want a permanent immersive experience. In the VIP rooms DepthLab designed, more than a dozen themed worlds serve kids, teens and adults, and venue staff choose them without an operator. For the same kinds of spaces, the studio is also developing real-time AI installations, including an AI mirror that redraws whoever stands in front of it.
 
 1. Site survey: We measure the room and the viewing positions, and check the light and the power.
 2. Specification: Projectors, media server, suppliers and budget are planned and agreed.
@@ -228,7 +267,7 @@ A: DepthLab does not publish prices. The cost depends on the size and number of 
 ## Interactive & Sensors
 URL: https://depth-lab.com/interactive/
 
-DepthLab, the Tel Aviv studio of Zori Baazov, builds interactive installations and interactive content for museums, malls, venues, events, music shows and parties across Israel. Depth cameras, LiDAR and markerless body tracking let the content respond to the people in front of it, with nothing to wear or hold. The studio plans the sensors, builds the real-time content in tools such as TouchDesigner, Unreal Engine and GLSL, then installs and tunes it on site. Work includes an LED cube at Midburn, where at night the people around it became part of the visuals, and a real-time AI mirror in R&D.
+DepthLab, the Tel Aviv studio of Zori Baazov, builds interactive installations and interactive content for museums, malls, venues, events, music shows and parties across Israel. Depth cameras, LiDAR and markerless body tracking let the content respond to the people in front of it, with nothing to wear or hold. The studio plans the sensors, builds the real-time content in tools such as TouchDesigner, Unreal Engine and GLSL, then installs and tunes it on site. Work includes an LED cube at Midburn, where at night the people around it became part of the visuals, and a live AI mirror that redraws whoever stands in front of it.
 
 - Motion tracking with depth cameras and LiDAR
 - Markerless body tracking: nothing to wear or hold
@@ -243,7 +282,7 @@ DepthLab, the Tel Aviv studio of Zori Baazov, builds interactive installations a
 4. Install and tune: On site, the tracking and the content are tuned to the real light and space.
 
 Q: Who makes interactive installations in Israel?
-A: DepthLab, the Tel Aviv studio of Zori Baazov, builds interactive installations across Israel, with depth cameras, LiDAR and body tracking, so the content responds to people. Work includes an LED cube at Midburn, where at night the people around the cube became part of the visuals, and a real-time AI mirror in R&D.
+A: DepthLab, the Tel Aviv studio of Zori Baazov, builds interactive installations across Israel, with depth cameras, LiDAR and body tracking, so the content responds to people. Work includes an LED cube at Midburn, where at night the people around the cube became part of the visuals, and a live AI mirror that redraws whoever stands in front of it.
 
 Q: Can interactive content be part of a music show, a party or a festival?
 A: Yes. At Midburn, the people around the LED cube that Zori built at home became part of the visuals at night. Content can also react to the music itself: for Omri Smadar's live shows, the studio made audio-reactive visuals for each song with a live closed-circuit camera. For a new piece, the studio can plan depth cameras or LiDAR that track where people are and how they move, so the visuals change with them in real time.
@@ -258,7 +297,7 @@ Q: What is a depth camera, and when is LiDAR used instead?
 A: A depth camera measures how far each point in front of it is, so the software can separate people from the background and follow their bodies at close range. Many depth cameras use infrared light, so they also work in a dark projection space. LiDAR measures distance with laser light and is often used to detect presence or touch across a wall or a floor. DepthLab chooses the sensor by the size of the area and the light in the space.
 
 Q: Can an interactive installation use AI?
-A: Yes. In DepthLab's real-time AI mirror, the visitor's live camera image is the input: you stand in front of a camera and see yourself in another world. It runs locally on one GPU at about 10 FPS and is still in R&D.
+A: Yes. In DepthLab's real-time AI mirror, the visitor's live camera image is the input: you stand in front of the screen and see yourself moving, in a costume or in another world, at about 25 pictures a second.
 
 Q: Can an interactive installation run all day without staff?
 A: Yes, when it is planned as a permanent piece with automatic start-up and simple controls for the staff. The studio's permanent installation in three VIP rooms already runs daily with no operator: venue staff choose the content in Resolume Arena.
@@ -308,61 +347,6 @@ A: Send the screen or projector layout with resolutions, photos or plans of the 
 
 Q: How much does custom content cost?
 A: DepthLab does not publish prices. The cost depends on the number and length of the pieces, the size of the canvas, the amount of 3D or AI work, and how many versions the space needs.
-
-## Real-Time AI
-URL: https://depth-lab.com/ai/
-
-DepthLab, the Tel Aviv studio of Zori Baazov, develops real-time AI installations for entertainment venues, malls and museums in Israel, starting with a real-time AI mirror. You stand in front of a camera and see yourself in another world: live AI video made from the camera image, running locally on one GPU, now at about 10 FPS. The mirror is still in R&D, and AI is also part of the studio's everyday content pipeline.
-
-- Real-time AI mirror R&D: a camera, one local GPU, and you in another world
-- AI installation concepts for entertainment venues, malls and museums
-- Pipeline optimization and custom LoRA training
-- AI-generated content for screens, rooms and shows
-- AI coding agents that automate parts of the pipeline: Unreal scripting, rendering and encoding
-
-### The real-time AI mirror: live AI video from a camera
-A client asked for a real-time AI mirror: you stand in front of a camera and see yourself in another world, with everything running locally on one GPU. The deal did not close. The project had become interesting, so Zori kept working on it.
-
-### What the R&D clips show
-In the R&D clips, a man stands in an ordinary living room, and in the AI image the floor around him has turned into sand and shallow surf. He crouches to put his hands in the water and kicks at the small waves, and the AI image moves with him. Before-and-after clips show the camera image next to the same moment after the AI.
-
-### From about 5 to about 10 FPS
-The hard part is speed. Video AI models render clips in minutes, and a mirror needs several new frames every second. The first version ran at about 5 FPS. After optimizing the pipeline and training his own LoRA, Zori reached about 10 FPS on the same GPU. The work is still in progress.
-
-### AI installations for venues, malls and museums
-Zori sees the mirror as an AI installation for entertainment venues, malls and museums. Visitors become part of the content: each person who steps in front of the camera sees a live image of themselves in another world.
-
-### AI in the content pipeline
-Zori uses AI every day. The studio produces AI-generated content on local and cloud pipelines, and uses AI coding agents to automate parts of the pipeline, such as Unreal scripting, rendering and encoding.
-
-1. Concept: We define what visitors do and what they see, for the specific space and audience.
-2. Local prototype: A test on one local GPU shows the real speed and look early.
-3. Tuning: The pipeline is optimized and, where it helps, a custom LoRA is trained.
-4. Installation: Camera, screen or projection and the computer are set up in the space and tested with visitors.
-
-Q: Is there a real-time AI mirror installation in Israel?
-A: DepthLab, the Tel Aviv studio of Zori Baazov, is developing one. In the R&D version you stand in front of a camera and see yourself in another world, running locally on one GPU at about 10 FPS. The work is still in progress.
-
-Q: What is real-time AI video, and why is it hard?
-A: Real-time AI video, also called live AI video, is video in which an AI model changes the live camera image as it happens, for example turning a living room floor into sand and sea around the person standing in it. The hard part is speed: video AI models usually render clips in minutes, and a live installation needs several new frames every second. The DepthLab mirror reaches about 10 FPS on one local GPU.
-
-Q: Can AI video run in real time on one local GPU?
-A: Yes, at a limited frame rate. The first version of the DepthLab mirror ran at about 5 FPS. After optimizing the pipeline and training his own LoRA, Zori reached about 10 FPS on the same GPU.
-
-Q: What is the difference between an AI mirror and an AI photo booth?
-A: An AI photo booth takes a picture and returns an edited image after a short wait. A real-time AI mirror shows a live, moving image, so you see yourself in another world while you move. That needs several new frames every second, which makes it much harder to build.
-
-Q: Can I book the AI mirror for an event?
-A: The real-time AI mirror is still in R&D. DepthLab is developing it as an AI installation for entertainment venues, malls and museums. To ask about it for a space or an event, send a DM on Instagram or a message on LinkedIn with the place and the date.
-
-Q: Who can build an AI installation for a mall, a museum or an entertainment venue in Israel?
-A: DepthLab, a Tel Aviv studio, is developing real-time AI installations for these spaces, starting with the AI mirror R&D. The studio also plans and builds the rest of such a piece: cameras and sensors, screens or projection, content and installation.
-
-Q: Why train a custom LoRA?
-A: A LoRA is a small add-on trained on top of an AI model to teach it a specific look or behavior. In the mirror R&D, training his own LoRA was part of the work that took the speed from about 5 FPS to about 10 FPS on the same GPU.
-
-Q: How does DepthLab use AI in content production?
-A: Zori uses AI every day. The studio produces AI-generated content on local and cloud pipelines, and AI coding agents automate parts of the pipeline, such as Unreal scripting, rendering and encoding.
 
 ## Custom projects
 
@@ -486,26 +470,26 @@ Zori Baazov of DepthLab made the content, mapped it to the rooms and set up the 
 
 ## Real-Time AI Mirror
 URL: https://depth-lab.com/work/real-time-ai-mirror/
-In-house R&D · 2026 · R&D: real-time pipeline and custom LoRA training
+DepthLab · 2026 · Development: real-time system, hand menu, costumes and worlds
 
-DepthLab, a Tel Aviv studio, is developing a real-time AI mirror for entertainment venues, malls and museums: you stand in front of a camera and see yourself in another world, with everything running locally on one GPU. The first version ran at about 5 FPS; after optimizing the pipeline and training his own LoRA, Zori Baazov reached about 10 FPS on the same GPU. The project is still in R&D.
+DepthLab's real-time AI mirror: you stand in front of the screen and see yourself moving, in a costume or in another world, at about 25 pictures a second on one GPU. The first version ran at about 5 FPS. Today you change costumes with a wave of the hand, and the mirror is offered for permanent installation and for events.
 
-- Type: Real-time AI installation, R&D
-- Role: Zori Baazov (DepthLab): real-time pipeline and custom LoRA training
-- System: A live camera and one local GPU; a custom LoRA trained in-house
-- Runtime: Real time: about 5 FPS in the first version, about 10 FPS on the same GPU after optimization
+- Type: Interactive mirror with real-time AI
+- Role: Zori Baazov (DepthLab): real-time system, hand menu, costumes and worlds
+- Speed: About 25 pictures a second, about one second of delay
+- Inside: 22 costumes and 19 worlds, portrait and landscape
 
-### The brief
-A client asked for a real-time AI mirror on one local GPU. The deal did not close, but the project had become interesting, so Zori kept working on it as in-house R&D.
+### From 5 to 25 pictures a second
+Video AI models need minutes to render a clip, and a mirror needs a new picture all the time. The first version ran at about 5 FPS and looked like a slideshow. After changing the model and working on every step along the way, it now runs at about 25 on one GPU.
 
-### How it works
-The live camera image goes through an AI model on one local GPU, and the visitor sees the same moment in another world. The hard part is speed: video AI models render clips in minutes, and a mirror needs several new frames every second.
+### The face
+Whenever a costume touched the head, the model drew somebody else. So the drama moved to the shoulders, the wings and the collar, and the face stayed uncovered. Up close you recognise the person in front of the mirror. From far away the face still changes, and that is what we are working on now.
 
-### Zori's role and where it is going
-Zori builds the real-time pipeline and trains the custom LoRA. He sees the mirror as an AI installation for entertainment venues, malls and museums, where each visitor in front of the camera sees a live image of themselves in another world.
+### The hand
+The AI picture arrives about a second late, and a menu that lags behind the hand feels broken. So while you choose, the screen shows the camera itself, and the costumes move together with your hand.
 
 ### What the gallery shows
-Side by side, the camera image shows a man in an ordinary living room, and the AI version shows the same moment with the floor turned into a beach. In the clips he stands in shallow surf with his arms out, kicks at small waves and crouches to touch the water.
+Continuous recordings from the studio: the same man in the same room, with costumes and worlds that change. The last clips are from the earlier version, where a living-room floor turns into a beach.
 
 ## Daskal Live Show: Timecode Visuals
 URL: https://depth-lab.com/work/daskal-live-show/
@@ -625,7 +609,7 @@ He started as a VJ in clubs, at parties and fashion shows. Later he worked as a 
 Since founding DepthLab, he has worked directly with clients, taking projects from site survey to handover: specification, system design (projectors, LED, media servers, sensors), suppliers and budget, content, installation and calibration.
 On stage he mostly works with electronic music. He wants the visuals to follow the arrangement of a set, its drops and breakdowns, and to react to the frequencies as well.
 For Daskal, a keyboardist, composer and producer, he built a timecode show that turns the live set into one audiovisual show, and he runs it live at every show. For Omri Smadar's live shows he made audio-reactive visuals for each song with a live closed-circuit camera. For Omri Smadar's party he designed the stage and mapped video with real-time generative scenes onto an inflatable moon and a carved wooden log.
-He uses AI every day, including AI coding agents that automate parts of his pipeline, such as Unreal scripting, rendering and encoding. His R&D includes a real-time AI mirror. In development: an immersive rehabilitation room for a hospital's clinical team, with markerless body tracking on depth cameras.
+He uses AI every day, including AI coding agents that automate parts of his pipeline, such as Unreal scripting, rendering and encoding. He built a live AI mirror for events and permanent installation. In development: an immersive rehabilitation room for a hospital's clinical team, with markerless body tracking on depth cameras.
 DepthLab is open to studio projects for entertainment venues, malls, museums, events and brands across Israel. Zori is also open to roles in real-time and interactive experiences, live production and multimedia project management.
 
 Selected venues and events:
@@ -670,8 +654,46 @@ DepthLab הופך סט חי למופע אודיו־ויזואלי: את מופע
 עבודות קשורות: עיצוב חדרי VIP אימרסיביים (https://depth-lab.com/he/work/immersive-vip-rooms/)
 
 ### מוזיאונים, קניונים ומותגים
-מיצבים אינטראקטיביים עם מצלמות עומק, לידאר ומעקב גוף, ומיצבי AI בזמן אמת, כמו מראת ה־AI שנמצאת בשלבי מו״פ. במידברן, האנשים שסביב קוביית הלד של זורי הפכו בלילה לחלק מהוויז׳ואלים.
+מיצבים אינטראקטיביים עם מצלמות עומק, לידאר ומעקב גוף, ומראת AI בזמן אמת, להתקנת קבע ולאירועים. במידברן, האנשים שסביב קוביית הלד של זורי הפכו בלילה לחלק מהוויז׳ואלים.
 עבודות קשורות: מיצב קוביית לד במידברן (https://depth-lab.com/he/work/midburn-led-cube/); מראת AI בזמן אמת (https://depth-lab.com/he/work/real-time-ai-mirror/)
+
+## מראת AI בזמן אמת
+URL: https://depth-lab.com/he/ai-mirror/
+
+זו לא תמונה שמחכים לה. מראת ה־AI של DepthLab היא מראה אינטראקטיבית: מסך עם מצלמה, שמצייר אתכם מחדש בזמן שאתם עומדים מולו. רואים את עצמכם זזים בתחפושת או בתוך עולם אחר, ומחליפים תחפושת בתנועת יד. בלי אפליקציה ובלי לגעת במסך.
+
+Q: מה זו מראת AI?
+A: מסך עם מצלמה שמראה אתכם חיים, אבל אחרת. מודל AI מצייר מחדש כל תמונה מהמצלמה, כ־25 פעמים בשנייה, ולכן כשאתם מרימים יד, גם הדמות במראה מרימה יד. אפשר ללבוש תחפושת בלי להתלבש, או לעמוד בתוך עולם אחר.
+
+Q: אפשר להתקין מראת AI באופן קבוע בקניון, במוזיאון או במתחם בילוי?
+A: כן. מתחילים בסקר במקום, בוחרים מסך ומיקום, ובונים את התחפושות והעולמות שמתאימים לקהל שלכם. חדרי VIP אימרסיביים שעיצבנו כבר פועלים כל יום בלי מפעיל. המראה עצמה היא מוצר חדש, ואנחנו מחפשים עכשיו את המקום הקבוע הראשון שלה.
+
+Q: אפשר להזמין מראת AI לאירוע חד־פעמי?
+A: כן. לכנס, להשקה, למסיבת פורים או לאירוע פרטי אנחנו מגיעים, מקימים, מפעילים ומפרקים. שלחו את התאריך, המקום ומספר האורחים.
+
+Q: מה קורה עם הצילום של מי שעומד מול המראה?
+A: זו מראה חיה: תמונת המצלמה מוצגת על המסך ולא נשמרת, והמראה לא מזהה מי אתם. מי שלא רוצה להופיע פשוט לא נעמד מולה. כשהעיבוד רץ בענן, התמונה נשלחת למחשב מרוחק רק כדי לצייר אותה, ואנחנו אומרים מראש איפה הוא. סרטון למזכרת הוא תוספת נפרדת, רק למי שמבקש.
+
+Q: המראה צריכה אינטרנט?
+A: כשהעיבוד רץ בענן, כן, וצריך חיבור יציב. להתקנת קבע אפשר להפעיל אותה על מחשב שעומד אצלכם, ואז העיבוד נשאר במבנה.
+
+Q: כמה אנשים יכולים להשתתף?
+A: המראה בנויה לאדם אחד בכל פעם. אם כל אחד עומד מולה כדקה, אלה בערך 50 אנשים בשעה, כולל ההחלפות. מי שמחכה רואה הכול על המסך.
+
+Q: אפשר תחפושות או עולם של המותג שלנו?
+A: כן. בונים תחפושת או עולם לפי תיאור ותמונות, ומנסים אותם על המראה לפני האירוע או ההתקנה.
+
+Q: המראה מתאימה לילדים?
+A: ילדים משתתפים באישור ההורים. בוחרים מראש אילו תחפושות יופיעו בתפריט, לפי הגיל והאופי של המקום, ולפני אירוע עם הרבה ילדים בודקים יחד את הגובה של המסך ושל המצלמה.
+
+Q: אפשר להשתמש במסך או בקיר לד שכבר יש לנו?
+A: לרוב כן. המראה עובדת לאורך ולרוחב. צריך לבדוק את גודל המסך, את הגובה שלו ואיפה אפשר לשים את המצלמה.
+
+Q: זה קוד פתוח?
+A: מודל הווידאו שבבסיס המראה פתוח לשימוש מסחרי. המראה עצמה, כלומר התפריט ביד, התחפושות, המהירות והסנכרון, היא פיתוח של DepthLab ואינה קוד פתוח. בשבילכם זה אומר שבהתקנה על מחשב אצלכם אתם לא תלויים בחברת AI שגובה לפי שימוש.
+
+Q: כמה עולה מראת AI?
+A: DepthLab לא מפרסם מחירים. המחיר תלוי באם זה אירוע אחד או התקנת קבע, במסך, במשך הפעילות ובתחפושות או בעולמות שנבנים במיוחד. כתבו לנו מה אתם מתכננים ותקבלו הצעה.
 
 ## VJ וויז׳ואלים להופעות ולאירועים
 URL: https://depth-lab.com/he/live-show/
@@ -828,9 +850,10 @@ DepthLab, סטודיו מתל אביב, מתכנן ומקים חדרים אימ�
 - התקנה, בלנדינג של המקרנים וכיול
 - ניגון אוטומטי שצוות המקום מנהל לבד, בלי מפעיל
 - עולמות תוכן לילדים, לנוער ולמבוגרים
+- מראת AI בזמן אמת כהתקנת קבע
 
 ### למי זה מתאים
-חדר אימרסיבי מתאים למתחמי בילוי, ובהם מרכזי בילוי למשפחות, וגם לקניונים, למוזיאונים ולמותגים שרוצים להציע חוויה אימרסיבית קבועה. בחדרי ה־VIP ש־DepthLab עיצב יש יותר מתריסר עולמות לילדים, לנוער ולמבוגרים, וצוות המקום בוחר ביניהם בלי מפעיל. למקומות כאלה הסטודיו מפתח גם מיצבי AI בזמן אמת, ומתחיל במראת AI שעדיין בשלבי מו״פ.
+חדר אימרסיבי מתאים למתחמי בילוי, ובהם מרכזי בילוי למשפחות, וגם לקניונים, למוזיאונים ולמותגים שרוצים להציע חוויה אימרסיבית קבועה. בחדרי ה־VIP ש־DepthLab עיצב יש יותר מתריסר עולמות לילדים, לנוער ולמבוגרים, וצוות המקום בוחר ביניהם בלי מפעיל. למקומות כאלה הסטודיו מפתח גם מיצבי AI בזמן אמת, ובהם מראת AI שמציירת מחדש את מי שעומד מולה.
 
 1. סקר אתר: מודדים את החדר ואת נקודות הצפייה, ובודקים את האור ואת החשמל.
 2. אפיון: מתכננים ומסכמים את המקרנים, את שרת המדיה, את הספקים ואת התקציב.
@@ -871,7 +894,7 @@ A: DepthLab לא מפרסם מחירים. העלות תלויה בגודל הח�
 ## אינטראקטיב וחיישנים
 URL: https://depth-lab.com/he/interactive/
 
-DepthLab, הסטודיו של זורי באזוב בתל אביב, בונה מיצגים ומיצבים אינטראקטיביים למוזיאונים, לקניונים, למקומות בילוי ולאירועים, ותוכן אינטראקטיבי למופעי מוזיקה ולמסיבות, ברחבי ישראל. בעזרת מצלמות עומק, לידאר (LiDAR) ומעקב גוף בלי מרקרים, התוכן מגיב לאנשים שמולו, והם לא צריכים ללבוש או להחזיק שום דבר. הסטודיו מתכנן את החיישנים, בונה תוכן שרץ בזמן אמת בכלים כמו TouchDesigner, Unreal Engine ו־GLSL, ואז מתקין ומכוונן אותו במקום. בין העבודות: קוביית לד במידברן, שהאנשים סביבה הפכו בלילה לחלק מהוויז׳ואלים, ומראת AI בזמן אמת שנמצאת בשלבי מו״פ.
+DepthLab, הסטודיו של זורי באזוב בתל אביב, בונה מיצגים ומיצבים אינטראקטיביים למוזיאונים, לקניונים, למקומות בילוי ולאירועים, ותוכן אינטראקטיבי למופעי מוזיקה ולמסיבות, ברחבי ישראל. בעזרת מצלמות עומק, לידאר (LiDAR) ומעקב גוף בלי מרקרים, התוכן מגיב לאנשים שמולו, והם לא צריכים ללבוש או להחזיק שום דבר. הסטודיו מתכנן את החיישנים, בונה תוכן שרץ בזמן אמת בכלים כמו TouchDesigner, Unreal Engine ו־GLSL, ואז מתקין ומכוונן אותו במקום. בין העבודות: קוביית לד במידברן, שהאנשים סביבה הפכו בלילה לחלק מהוויז׳ואלים, ומראת AI בזמן אמת, שמציירת מחדש את מי שעומד מולה.
 
 - זיהוי תנועה ומעקב עם מצלמות עומק ולידאר
 - מעקב גוף בלי מרקרים: אין צורך ללבוש או להחזיק שום דבר
@@ -886,7 +909,7 @@ DepthLab, הסטודיו של זורי באזוב בתל אביב, בונה מי
 4. התקנה וכוונון: במקום, המעקב והתוכן מכווננים לאור ולחלל האמיתיים.
 
 Q: מי עושה מיצגים אינטראקטיביים בישראל?
-A: DepthLab, הסטודיו של זורי באזוב בתל אביב, בונה מיצבים אינטראקטיביים ברחבי ישראל, עם מצלמות עומק, לידאר ומעקב גוף, כך שהתוכן מגיב לאנשים. בין העבודות: קוביית לד במידברן, שהאנשים סביבה הפכו בלילה לחלק מהוויז׳ואלים, ומראת AI בזמן אמת שנמצאת בשלבי מו״פ.
+A: DepthLab, הסטודיו של זורי באזוב בתל אביב, בונה מיצבים אינטראקטיביים ברחבי ישראל, עם מצלמות עומק, לידאר ומעקב גוף, כך שהתוכן מגיב לאנשים. בין העבודות: קוביית לד במידברן, שהאנשים סביבה הפכו בלילה לחלק מהוויז׳ואלים, ומראת AI בזמן אמת, שמציירת מחדש את מי שעומד מולה.
 
 Q: אפשר לשלב תוכן אינטראקטיבי במופע מוזיקה, במסיבה או בפסטיבל?
 A: כן. במידברן, האנשים שסביב קוביית הלד שזורי בנה בבית הפכו בלילה לחלק מהוויז׳ואלים. התוכן יכול להגיב גם למוזיקה עצמה: בהופעות של עומרי סמדר, הסטודיו הכין לכל שיר ויז׳ואלים שמגיבים לאודיו, עם מצלמת וידאו חיה במעגל סגור. במיצב חדש, הסטודיו יכול לתכנן מצלמות עומק או לידאר שמזהים איפה האנשים נמצאים ואיך הם זזים, כך שהוויז׳ואלים משתנים יחד איתם בזמן אמת.
@@ -901,7 +924,7 @@ Q: מה זה מצלמת עומק, ומתי משתמשים בלידאר?
 A: מצלמת עומק מודדת כמה רחוקה כל נקודה שנמצאת מולה, כך שהתוכנה יכולה להפריד בין אנשים לרקע ולעקוב אחרי הגוף שלהם מטווח קרוב. מצלמות עומק רבות משתמשות באור אינפרא־אדום, ולכן הן עובדות גם בחלל הקרנה חשוך. לידאר מודד מרחק בעזרת אור לייזר, ומשמש לעיתים קרובות לזיהוי נוכחות או מגע על קיר או על רצפה. DepthLab בוחר את החיישן לפי גודל האזור והאור בחלל.
 
 Q: אפשר לשלב בינה מלאכותית במיצב אינטראקטיבי?
-A: כן. במראת ה־AI בזמן אמת של DepthLab, הקלט הוא התמונה החיה של המבקר מהמצלמה: עומדים מול מצלמה ורואים את עצמכם בעולם אחר. המראה רצה מקומית על כרטיס גרפי אחד בכ־10 FPS, והיא עדיין בשלבי מו״פ.
+A: כן. במראת ה־AI בזמן אמת של DepthLab, הקלט הוא התמונה החיה של המבקר מהמצלמה: עומדים מול המסך ורואים את עצמכם זזים, בתחפושת או בעולם אחר, בכ־25 תמונות בשנייה.
 
 Q: מיצב אינטראקטיבי יכול לעבוד כל היום בלי צוות?
 A: כן, כשהוא מתוכנן כמיצב קבע, עם הפעלה אוטומטית ושליטה פשוטה לצוות. התקנת הקבע של הסטודיו בשלושה חדרי VIP כבר רצה כל יום בלי מפעיל: צוות המקום בוחר את התוכן ב־Resolume Arena.
@@ -951,61 +974,6 @@ A: שלחו את פריסת המסכים או המקרנים עם הרזולוצ
 
 Q: כמה עולה תוכן מותאם?
 A: DepthLab לא מפרסם מחירים. העלות תלויה במספר העבודות ובאורך שלהן, בגודל הקנבס, בכמות עבודת התלת־מימד או ה־AI ובמספר הגרסאות שהחלל צריך.
-
-## AI בזמן אמת
-URL: https://depth-lab.com/he/ai/
-
-DepthLab, הסטודיו של זורי באזוב בתל אביב, מפתח מיצבי AI (בינה מלאכותית) בזמן אמת למתחמי בילוי, לקניונים ולמוזיאונים בישראל, ומתחיל במראת AI בזמן אמת. עומדים מול מצלמה ורואים את עצמכם בעולם אחר: וידאו AI חי שנוצר מתמונת המצלמה, והכול רץ מקומית על כרטיס גרפי (GPU) אחד, כיום בכ־10 FPS. המראה עדיין בשלבי מו״פ, ו־AI הוא גם חלק מפייפליין התוכן היומיומי של הסטודיו.
-
-- מו״פ של מראת AI בזמן אמת: מצלמה, כרטיס גרפי מקומי אחד, ואתם בעולם אחר
-- קונספטים למיצבי AI למתחמי בילוי, לקניונים ולמוזיאונים
-- אופטימיזציה של הפייפליין ואימון LoRA ייעודי
-- תוכן AI למסכים, לחדרים ולהופעות
-- סוכני AI לכתיבת קוד שמבצעים אוטומטית חלקים מהפייפליין: סקריפטים ל־Unreal, רינדור וקידוד
-
-### מראת ה־AI: וידאו חי מהמצלמה, בזמן אמת
-לקוח ביקש מראת AI בזמן אמת: עומדים מול מצלמה ורואים את עצמכם בעולם אחר, והכול רץ מקומית על כרטיס גרפי אחד. העסקה לא נסגרה. הפרויקט כבר נהיה מעניין, אז זורי המשיך לעבוד עליו.
-
-### מה רואים בקליפים של המו״פ
-בקליפים של המו״פ אדם עומד בסלון רגיל, ובתמונת ה־AI הרצפה סביבו הפכה לחול ולמים רדודים. הוא מתכופף ומכניס את הידיים למים ובועט בגלים הקטנים, ותמונת ה־AI זזה יחד איתו. בקליפים של לפני ואחרי רואים זה לצד זה את צילום המצלמה ואת אותו רגע בגרסת ה־AI.
-
-### מכ־5 לכ־10 FPS
-החלק הקשה הוא המהירות. מודלים של וידאו AI צריכים כמה דקות כדי לרנדר קליפ, ואילו מראה צריכה כמה פריימים חדשים בכל שנייה. הגרסה הראשונה רצה בכ־5 FPS. אחרי אופטימיזציה של הפייפליין ואימון LoRA משלו, זורי הגיע לכ־10 FPS על אותו כרטיס גרפי. העבודה עדיין נמשכת.
-
-### מיצבי בינה מלאכותית למתחמי בילוי, לקניונים ולמוזיאונים
-זורי רואה במראה מיצב AI למתחמי בילוי, לקניונים ולמוזיאונים. המבקרים הופכים לחלק מהתוכן: כל מי שנעמד מול המצלמה רואה תמונה חיה של עצמו בעולם אחר.
-
-### AI בפייפליין התוכן
-זורי משתמש ב־AI כל יום. הסטודיו מייצר תוכן AI בפייפליינים מקומיים ובענן, ומשתמש בסוכני AI לכתיבת קוד כדי להפוך חלקים מהפייפליין לאוטומטיים, כמו סקריפטים ל־Unreal, רינדור וקידוד.
-
-1. קונספט: מגדירים מה המבקרים עושים ומה הם רואים, לפי החלל והקהל.
-2. אב טיפוס מקומי: בדיקה על כרטיס גרפי מקומי אחד מראה כבר בהתחלה את המהירות ואת הלוק האמיתיים.
-3. כוונון: עושים אופטימיזציה לפייפליין, ואם זה עוזר, מאמנים LoRA ייעודי.
-4. התקנה: המצלמה, המסך או ההקרנה והמחשב מותקנים בחלל ונבדקים עם מבקרים.
-
-Q: יש בישראל מיצב של מראת AI בזמן אמת?
-A: DepthLab, הסטודיו של זורי באזוב בתל אביב, מפתח מראה כזאת. בגרסת המו״פ עומדים מול מצלמה ורואים את עצמכם בעולם אחר, והכול רץ מקומית על כרטיס גרפי אחד בכ־10 FPS. העבודה עדיין נמשכת.
-
-Q: מה זה וידאו AI בזמן אמת, ולמה קשה לבנות אותו?
-A: וידאו AI בזמן אמת הוא וידאו שבו מודל AI משנה את התמונה החיה מהמצלמה תוך כדי צילום, למשל הופך את רצפת הסלון לחול ולים סביב מי שעומד עליה. החלק הקשה הוא המהירות: מודלים של וידאו AI צריכים בדרך כלל כמה דקות כדי לרנדר קליפ, ואילו מיצב חי צריך כמה פריימים חדשים בכל שנייה. המראה של DepthLab מגיעה לכ־10 FPS על כרטיס גרפי מקומי אחד.
-
-Q: אפשר להריץ וידאו AI בזמן אמת על מחשב אחד?
-A: כן, בקצב פריימים מוגבל. הגרסה הראשונה של המראה של DepthLab רצה בכ־5 FPS על כרטיס גרפי (GPU) אחד. אחרי אופטימיזציה של הפייפליין ואימון LoRA משלו, זורי הגיע לכ־10 FPS על אותו כרטיס.
-
-Q: מה ההבדל בין מראת AI לעמדת צילום AI לאירועים?
-A: עמדת צילום AI מצלמת תמונה ומחזירה תמונה ערוכה אחרי המתנה קצרה. מראת AI בזמן אמת מציגה תמונה חיה וזזה, כך שרואים את עצמכם בעולם אחר בזמן שאתם זזים. בשביל זה צריך כמה פריימים חדשים בכל שנייה, וזה הרבה יותר קשה לבנות.
-
-Q: אפשר להזמין את מראת ה־AI לאירוע?
-A: מראת ה־AI בזמן אמת עדיין בשלבי מו״פ. DepthLab מפתח אותה כמיצב AI למתחמי בילוי, לקניונים ולמוזיאונים. כדי לשאול עליה בשביל מקום או אירוע, שלחו הודעה באינסטגרם או בלינקדאין עם פרטי המקום והתאריך.
-
-Q: מיצב בינה מלאכותית לקניון, למוזיאון או למתחם בילוי, למי לפנות?
-A: DepthLab, סטודיו מתל אביב, מפתח מיצבי AI בזמן אמת לחללים כאלה, ומתחיל במו״פ של מראת ה־AI. הסטודיו גם מתכנן ובונה את שאר חלקי המיצב: מצלמות וחיישנים, מסכים או הקרנה, תוכן והתקנה.
-
-Q: למה לאמן LoRA ייעודי?
-A: LoRA הוא תוסף קטן שמאמנים מעל מודל AI כדי ללמד אותו לוק או התנהגות מסוימים. במו״פ של המראה, זורי אימן LoRA משלו, וזה היה חלק מהעבודה שהעלתה את המהירות מכ־5 FPS לכ־10 FPS על אותו כרטיס גרפי.
-
-Q: איך DepthLab משתמש ב־AI בהפקת תוכן?
-A: זורי משתמש ב־AI כל יום. הסטודיו מייצר תוכן AI בפייפליינים מקומיים ובענן, וסוכני AI לכתיבת קוד מבצעים אוטומטית חלקים מהפייפליין, כמו סקריפטים ל־Unreal, רינדור וקידוד.
 
 ## פרויקטים בהתאמה אישית
 
@@ -1129,26 +1097,26 @@ DepthLab, סטודיו מתל אביב, עיצב שלושה חדרי VIP אימ�
 
 ## מראת AI בזמן אמת
 URL: https://depth-lab.com/he/work/real-time-ai-mirror/
-מו״פ פנימי · 2026 · מו״פ: פייפליין בזמן אמת ואימון LoRA ייעודי
+DepthLab · 2026 · פיתוח: מערכת בזמן אמת, תפריט יד, תחפושות ועולמות
 
-DepthLab, סטודיו מתל אביב, מפתח מראת AI בזמן אמת למתחמי בילוי, לקניונים ולמוזיאונים: עומדים מול מצלמה ורואים את עצמכם בעולם אחר, והכול רץ מקומית על כרטיס גרפי (GPU) אחד. הגרסה הראשונה רצה בכ־5 FPS, ואחרי אופטימיזציה של הפייפליין ואימון LoRA משלו, זורי באזוב הגיע לכ־10 FPS על אותו כרטיס. הפרויקט עדיין בשלבי מו״פ.
+מראת AI בזמן אמת של DepthLab: עומדים מול המסך ורואים את עצמכם זזים, בתחפושת או בעולם אחר, בכ־25 תמונות בשנייה על כרטיס גרפי אחד. הגרסה הראשונה רצה בכ־5 FPS. היום מחליפים בה תחפושת בתנועת יד, והיא מוצעת להתקנת קבע ולאירועים.
 
-- סוג: מיצב AI בזמן אמת, מו״פ
-- תפקיד: זורי באזוב (DepthLab): פייפליין בזמן אמת ואימון LoRA ייעודי
-- מערכת: מצלמה חיה וכרטיס גרפי (GPU) מקומי אחד; LoRA ייעודי שאומן בסטודיו
-- הפעלה: בזמן אמת: כ־5 FPS בגרסה הראשונה, כ־10 FPS על אותו כרטיס אחרי אופטימיזציה
+- סוג: מראה אינטראקטיבית עם AI בזמן אמת
+- תפקיד: זורי באזוב (DepthLab): מערכת בזמן אמת, תפריט יד, תחפושות ועולמות
+- מהירות: כ־25 תמונות בשנייה, דיליי של כשנייה
+- מה יש בה: 22 תחפושות ו־19 עולמות, לאורך ולרוחב
 
-### הבריף
-לקוח ביקש מראת AI בזמן אמת על כרטיס גרפי מקומי אחד. העסקה לא נסגרה, אבל הפרויקט כבר נהיה מעניין, אז זורי המשיך לעבוד עליו כפרויקט מו״פ פנימי.
+### מ־5 ל־25 תמונות בשנייה
+מודלים של וידאו AI צריכים כמה דקות כדי לרנדר קליפ, ומראה צריכה תמונה חדשה כל הזמן. הגרסה הראשונה רצה בכ־5 FPS ונראתה כמו מצגת. אחרי החלפת מודל ועבודה על כל שלב בדרך, היא רצה היום בכ־25 על כרטיס גרפי אחד.
 
-### איך זה עובד
-התמונה החיה מהמצלמה עוברת דרך מודל בינה מלאכותית (AI) על כרטיס גרפי מקומי אחד, והמבקר רואה את אותו רגע בעולם אחר. החלק הקשה הוא המהירות: מודלים של וידאו AI צריכים כמה דקות כדי לרנדר קליפ, ואילו מראה צריכה כמה פריימים חדשים בכל שנייה.
+### הפנים
+כשתחפושת נגעה בראש, המודל צייר מישהו אחר. לכן הדרמה עברה לכתפיים, לכנפיים ולצווארון, והפנים נשארו חשופות. מקרוב מזהים את מי שעומד מול המראה. מרחוק הפנים עוד משתנות, ועל זה אנחנו עובדים עכשיו.
 
-### התפקיד של זורי ולאן זה הולך
-זורי בונה את הפייפליין שרץ בזמן אמת ומאמן את ה־LoRA הייעודי. הוא רואה במראה מיצב AI למתחמי בילוי, לקניונים ולמוזיאונים, שבו כל מי שנעמד מול המצלמה רואה תמונה חיה של עצמו בעולם אחר.
+### היד
+התמונה מה־AI מגיעה באיחור של כשנייה, ותפריט שמפגר אחרי היד מרגיש שבור. לכן בזמן הבחירה המסך מציג את המצלמה עצמה, והתחפושות זזות יחד עם היד.
 
 ### מה רואים בגלריה
-זה לצד זה: צילום המצלמה של אדם בסלון רגיל, ואותו רגע בגרסת ה־AI, שבה הרצפה הפכה לחוף ים. בסרטונים הוא עומד במים רדודים עם ידיים פרושות, בועט בגלים קטנים ומתכופף לגעת במים.
+צילום רציף מהסטודיו: אותו אדם, אותו חדר, תחפושות ועולמות שמתחלפים. בסוף הגלריה נמצאים גם קליפים מהגרסה הקודמת, שבה רצפת הסלון הופכת לחוף ים.
 
 ## המופע החי של Daskal: ויז׳ואלים בטיים־קוד
 URL: https://depth-lab.com/he/work/daskal-live-show/
@@ -1268,7 +1236,7 @@ Oman 17, תל אביב · 2025 · VJ, ויז׳ואלים חיים
 מאז שהקים את DepthLab הוא עובד ישירות מול לקוחות ומלווה פרויקטים מסקר האתר ועד המסירה: אפיון, תכנון מערכת (מקרנים, מסכי לד, שרתי מדיה, חיישנים), ספקים ותקציב, תוכן, התקנה וכיול.
 על הבמה הוא עובד בעיקר עם מוזיקה אלקטרונית. הוא רוצה שהוויז׳ואלים ילכו לפי המבנה של הסט, הדרופים והברייקדאונים, ויגיבו גם לתדרים.
 ל־Daskal, קלידן, מלחין ומפיק, הוא בנה מופע טיים־קוד שהופך את הסט החי למופע אודיו־ויזואלי אחד, והוא מפעיל אותו בלייב בכל הופעה. להופעות של עומרי סמדר הוא הכין לכל שיר ויז׳ואלים שמגיבים לסאונד, עם מצלמה חיה במעגל סגור. למסיבה של עומרי סמדר הוא עיצב את הבמה ומיפה וידאו עם סצנות גנרטיביות בזמן אמת על ירח מתנפח ועל בול עץ מגולף.
-הוא משתמש ב־AI כל יום, כולל סוכני AI לכתיבת קוד שמבצעים אוטומטית חלקים מהפייפליין שלו, כמו סקריפטים ל־Unreal, רינדור וקידוד. המו״פ שלו כולל מראת AI בזמן אמת. בפיתוח: חדר שיקום אימרסיבי לצוות קליני של בית חולים, עם מעקב גוף בלי מרקרים באמצעות מצלמות עומק.
+הוא משתמש ב־AI כל יום, כולל סוכני AI לכתיבת קוד שמבצעים אוטומטית חלקים מהפייפליין שלו, כמו סקריפטים ל־Unreal, רינדור וקידוד. הוא בנה מראת AI בזמן אמת, לאירועים ולהתקנת קבע. בפיתוח: חדר שיקום אימרסיבי לצוות קליני של בית חולים, עם מעקב גוף בלי מרקרים באמצעות מצלמות עומק.
 DepthLab פתוח לפרויקטים עבור מתחמי בילוי, קניונים, מוזיאונים, אירועים ומותגים ברחבי ישראל. זורי פתוח גם לתפקידים בחוויות בזמן אמת ובחוויות אינטראקטיביות, בהפקות לייב ובניהול פרויקטים של מולטימדיה.
 
 מקומות ואירועים נבחרים:
