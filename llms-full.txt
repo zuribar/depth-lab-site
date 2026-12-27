@@ -7,6 +7,7 @@ Founder: Zori Baazov (Hebrew: זורי באזוב), VJ & Real-Time Experience Cr
 - Live shows and audiovisual shows: Zori designs and runs live visuals for musicians and audiovisual shows across Israel. [Daskal](https://depth-lab.com/work/daskal-live-show/), a keyboardist, composer and producer, performs with a timecode show that Zori built for the set (a visual language for the set, content synced to the music via timecode, a cue list) and has run live at every date since 2025. For [Omri Smadar's party](https://depth-lab.com/work/audio-reactive-stage-mapping/) in September 2026, the studio designed the stage and made custom video mapping for it, together with Erez Cohen: an inflatable moon and a carved wooden log with real-time generative scenes; earlier, for Omri Smadar's live shows in December 2025, Zori made audio-reactive visuals for each song with a live closed-circuit camera. Other live work: club nights at [Oman 17](https://depth-lab.com/work/oman-17-club-nights/) in Tel Aviv in 2025, where Zori played live visuals as VJ, and [White Night 2025](https://depth-lab.com/work/white-night-tel-aviv-museum/) at the Tel Aviv Museum of Art, where he ran the visuals for three stages in parallel.
 - Interactive work: content that responds to people, built with depth cameras, LiDAR and body tracking, in tools such as TouchDesigner, Unreal Engine and GLSL. At [Midburn 2025](https://depth-lab.com/work/midburn-led-cube/), the people around Zori's LED cube became part of the visuals at night. In development: an immersive rehabilitation room for a hospital's clinical team, with markerless body tracking on depth cameras.
 - LED work: [a 2.5 m 3D LED tower](https://depth-lab.com/work/led-tower-live/) of four LED modules (about 20,400 pixels), mapped in 3D and played live by Zori from TouchDesigner over Art-Net in November 2026; [an LED DJ stage concept](https://depth-lab.com/work/led-dj-stage-concept/) simulated in Unreal Engine with every LED, the club lights and the music (not built yet); and [the Midburn 2025 LED cube](https://depth-lab.com/work/midburn-led-cube/), about 49,000 pixels, where a depth camera turned the people around it into light.
+- Real-time AI: [a live AI mirror](https://depth-lab.com/ai-mirror/) that redraws whoever stands in front of the screen about 25 times a second, about one second late, one person at a time. 22 costumes are chosen with a hand, without touching the screen, and 19 worlds are ready. Offered for company events, weddings, Purim parties and permanent installation across Israel. It is not a photo booth and gives no prints. The system is new: it works in the studio, and it has not been at a public event, in a permanent installation or on a stage yet.
 - Experiments: [LAB](https://depth-lab.com/work/lab-video-mapping/), where Zori runs his experiments before they reach the real world: LEDs that follow his hand, live closed-circuit cameras, real-time AI, generative visuals and video mapping on real objects such as a carved relief.
 
 Live visuals, projection mapping and interactive installations
@@ -45,19 +46,19 @@ Q: Can I book the AI mirror for a one-time event?
 A: Yes. For a conference, a launch, a Purim party or a private event we come, set it up, run it and take it down. Send the date, the place and the number of guests.
 
 Q: What happens to the camera pictures?
-A: It is a live mirror: the camera picture is shown on the screen and not saved, and the mirror does not recognise who you are. Anyone who does not want to appear simply does not step in front of it. With cloud processing the picture is sent to a remote computer only to be drawn, and we tell you in advance where it is. A clip to keep is a separate option, only for people who ask for it.
+A: It is a live mirror: the camera picture is shown on the screen and not saved, and the mirror does not recognise who you are. Anyone who does not want to appear simply does not step in front of it. Today the picture is sent to a remote computer only to be drawn, and we tell you in advance where it is. A clip to keep is a separate option, only for people who ask for it.
 
 Q: Does the mirror need internet?
-A: With cloud processing, yes, and the connection has to be stable. A permanent installation can run on a computer in your venue, and then the processing stays in the building.
+A: Yes, a stable line: today the processing runs in the cloud. For a permanent installation a computer in your venue can also be planned, so that the pictures stay there. We have not run the mirror that way yet.
 
 Q: How many people can use it?
-A: The mirror is built for one person at a time. At about a minute each, that is roughly 50 people an hour, including the changes. Everyone waiting can watch the screen.
+A: The mirror is built for one person at a time. At about a minute each, that is 30 to 50 people an hour by our calculation, including the changes. Everyone waiting can watch the screen.
 
 Q: Can you make costumes or a world for our brand?
 A: Yes. A costume or a world is built from a description and pictures, and tried on the mirror before the event or the installation.
 
 Q: Is it suitable for children?
-A: Children take part with their parents' consent. We choose in advance which costumes appear in the menu, to suit the age and the place, and before an event with many children we check the height of the screen and the camera together.
+A: Yes, with the parents' consent. We have not tried it with children yet, so a demo comes first: we check the height of the screen and the camera, and choose costumes that suit the age and the place.
 
 Q: Can it use a screen or an LED wall we already have?
 A: Usually yes. The mirror works in portrait and in landscape. We need to check the size and height of the screen and where the camera can go.
@@ -348,6 +349,262 @@ A: Send the screen or projector layout with resolutions, photos or plans of the 
 Q: How much does custom content cost?
 A: DepthLab does not publish prices. The cost depends on the number and length of the pieces, the size of the canvas, the amount of 3D or AI work, and how many versions the space needs.
 
+## Real-time AI: mirror, events, installations, stage
+URL: https://depth-lab.com/real-time-ai/
+
+Real-time AI is video that is made while you watch it. There is no finished clip and no render to wait for: the system takes the camera picture and redraws it about 25 times a second. The same person and the same movement, in a costume, with gold dripping from the hands or inside another world. Several DepthLab services are built on this system.
+
+### What you can book
+- AI mirror: A portrait screen that dresses whoever stands in front of it. You change costumes with your hand. For venues and events.
+- AI for events: A conference, a launch, a wedding or a bat mitzvah: which AI activation fits, and what it needs on site.
+- Purim costume mirror: 22 costumes without changing clothes, for company parties, malls and clubs.
+- Interactive AI installations: A mirror, a wall or a room that responds to whoever walks in. For museums, malls and brand spaces.
+- AI visuals for live shows: A camera on one artist or one dancer, and the big screen redraws them.
+
+### Filter, AI video or real-time AI: what is the difference?
+- When the picture is made: Phone filter: On the spot; AI video: In advance; Real-time AI: On the spot, about a second late
+- What changes: Phone filter: A layer on the face; AI video: Everything; Real-time AI: The clothes or the whole room
+- Follows your movement: Phone filter: Yes; AI video: No; Real-time AI: Yes
+- Main use: Phone filter: A story; AI video: A clip, an ad, screen content; Real-time AI: A mirror, an installation, an event, a stage
+
+### The system in short
+- Speed: About 25 pictures a second
+- Delay: About one second
+- Visitors: One person at a time
+- Where it runs: In the cloud today
+- Ready to use: 22 costumes and 19 worlds
+- Format: Portrait and landscape
+- Camera picture: Shown, not saved
+- A world of your own: Built from a description and pictures
+
+The system is new and works in our studio. Now we are looking for its first event, its first permanent place and its first stage.
+
+Q: What is real-time AI video?
+A: Video that an AI model makes while you watch, from what the camera sees at that moment. When you raise a hand, the figure on the screen raises a hand, about a second later. An AI video clip is different: it is made once and then only plays.
+
+Q: Can the world match our brand?
+A: Yes. A world or a costume is built from a description and pictures, and tried in front of a camera before the event or the installation.
+
+Q: What are the limits of real-time AI?
+A: The system works with one person at a time, there is a steady delay of about a second, and the picture is less sharp than a finished clip. We plan the screen, the distance and the light accordingly, and show a live demo before anything is agreed.
+
+Q: Does it need internet?
+A: Yes, a stable line: today the processing runs in the cloud. A computer at your place can also be planned, but we have not run the system that way yet.
+
+Q: Who builds and runs it?
+A: Zori Baazov, who founded DepthLab in Tel Aviv. He is a VJ who also builds immersive rooms, projection mapping and LED installations, and he developed the AI mirror. The person who builds the system is the person who comes to you.
+
+## Live AI activations for events
+URL: https://depth-lab.com/ai-for-events/
+
+Most AI booths at events take a photo and give it back after a few seconds. Here the guest is on the screen within a second, moving in a costume or inside another world. Everyone in the queue sees it too, so waiting becomes part of the event.
+
+### What is on the screen
+In every clip the same man stands in front of the camera, in his ordinary clothes. The system drew the costumes and the worlds. Filmed in our studio. In the costume clips the system drew the face once more after the filming. Since then it has also run in real time in our studio, with the same man.
+
+### Which AI activation fits your event?
+- AI photo booth: What guests get: An edited picture: a print, a magnet or a file; When it fits: When every guest should leave with a keepsake
+- AI clip made in advance: What guests get: One clip that everyone watches; When it fits: For a single moment: an entrance, a greeting, an opening
+- Live AI mirror: What guests get: They see themselves moving, and change character with a hand; When it fits: When you want people to stop, play and watch
+- AI on stage: What guests get: Whoever is on stage is redrawn on the big screen; When it fits: For a show, a dance or one part of the evening
+
+The mirror and clips for screens we do. AI on stage works in our studio and has not been on a stage yet. We do not offer a photo booth with prints, and sometimes that is the right choice.
+
+### Entertainment ideas for corporate events, trade shows and weddings
+- Corporate events: Costumes or a world in the colours and the theme of the brand. One person stands in front of the screen, and everybody else watches.
+- Conferences and trade shows: A screen with a person moving inside it draws visitors' eyes to a trade show booth. A world can be built around the product.
+- Launches and brand activations: The world on the screen is built around the campaign, and it can change during the evening.
+- Bar and bat mitzvahs: You choose a character with a hand, and everybody sees it on the screen. A demo comes first, with the parents' consent.
+- Weddings: A corner at the reception, with soft light and a screen that everyone can see.
+- Purim costume mirror: For company parties, malls and clubs.
+
+### Six questions for any AI activation supplier
+- How long until the guest sees a result?: About a second. From then on it runs at about 25 pictures a second, always about a second behind the movement.
+- How many guests an hour?: 30 to 50 by our calculation, including the changes: one person at a time, about a minute each. At an event of 200 guests that is a third to a half of them in two hours, and the others watch on the screen.
+- What happens to the guests' pictures?: The camera picture is shown and not saved. Today the picture is sent to a remote computer only to be drawn, and we tell you in advance where it is.
+- What does it need in the hall?: A normal socket, soft light on the face, a clear wall behind, about 1.2 to 1.5 metres between the guest and the screen, and a stable internet line. We test the line before the event.
+- Can we see it working first?: Yes. We start with a live demo, with a real person in front of the camera.
+- What is included?: Setting up, running and taking down, anywhere in Israel. Our screen or yours.
+
+The mirror is new. It works in our studio, and it has not been at an event with guests yet. So we start with a live demo, and you decide after you have seen it.
+
+Q: What is an AI activation at an event?
+A: A station where a camera sees the guest and AI draws them again: an edited photo, a drawing, a clip or live video that moves with them on a screen. The big difference is whether the guest waits for the result or sees it being made.
+
+Q: AI photo booth for events and weddings, or a live AI mirror: which one to choose?
+A: A photo booth gives one picture to keep. An AI mirror shows the guest moving, in real time, and they can change costumes as often as they like. If a magnet for every guest is what matters most, choose a photo booth.
+
+Q: Do guests get photos or a video from the event?
+A: Everything happens on the screen, and people can film it with their phones. A short clip to keep is an extra that we plan in advance, and we record only people who ask.
+
+Q: Does it suit a bar or bat mitzvah?
+A: Yes, with the parents' consent. We have not tried it with children yet, so a demo comes first: we check the height of the screen and the camera, and choose costumes that suit the age.
+
+Q: How far ahead should we book?
+A: As soon as there is a date and a place. 22 costumes and 19 worlds are ready, and with them we only need to check the place and the internet line. A costume or a world made for you needs time for testing, so do not leave that for the last week.
+
+Q: How much does an AI activation for an event cost?
+A: DepthLab does not publish prices. The price depends on the running time, the screen, the place and any content made for you. Send the date, the place and the number of guests and you will get a quote.
+
+## An AI costume mirror for Purim
+URL: https://depth-lab.com/purim/
+
+Not everyone comes to a Purim party in costume, and almost nobody changes it halfway through the night. In front of the mirror you change as often as you like: put a hand on the hanger that appears next to your face, choose, and the costume is on you and moves with you, about a second late.
+
+### One man, six costumes
+He stands in front of the camera in his ordinary clothes, and the mirror drew the costumes. Filmed in our studio. In the costume clips the system drew the face once more after the filming. Since then it has also run in real time in our studio, with the same man.
+
+### Four Purim party ideas for adults
+- At the entrance: Whoever came without a costume picks one on the screen, and there is already something to talk about.
+- A costume contest: Each contestant chooses a character with a hand, and the crowd decides by applause.
+- Next to the DJ: A big screen, and the whole floor sees whoever is standing in front of it.
+- A branded costume: A character in your colours and theme, built and tested before the night.
+
+### Who it suits
+- Company Purim parties
+- Malls and entertainment venues in the week of Purim
+- Clubs, bars and big parties
+- Municipal events and community centres
+- Private parties
+
+### From the first message to the party
+1. Date and place: Tell us when, where and how many people. We check where the screen will stand and whether the internet line is stable.
+2. Choose the costumes: Which costumes appear, to suit the crowd, and whether one is made for you.
+3. Try it first: We set a live demo, and you see the costumes before the event.
+4. At the event: We set it up, run it and take it down.
+
+### What it needs on site
+- Distance from the screen: About 1.2 to 1.5 metres
+- Visitors: One at a time, 30 to 50 an hour by our calculation
+- Light and background: Soft light on the face, and a clear wall behind
+- Screen: Ours or yours, portrait or landscape
+- Power and internet: A normal socket and a stable line
+- Choosing a costume: With a hand, without touching the screen
+
+The mirror is new. It works in our studio, and it has not been at an event with guests yet. So we start with a live demo, and you decide after you have seen it.
+
+Q: What works at a Purim party for adults who come without a costume?
+A: Something that gives them a costume on the spot. In front of the costume mirror each person chooses a character with a hand, sees it move with them and makes room for the next one. There is nothing to bring and nothing to give back.
+
+Q: Is it a Purim photo booth?
+A: Not exactly. A photo booth gives a picture or a magnet. Here you see yourself moving in a costume on a screen that everyone can see, and people can film it with their phones.
+
+Q: Which costumes are there?
+A: 22 ready costumes, among them a dragon, a black angel, a samurai, a vampire, a raven, a forest spirit, a dark rose, a king of bones, a mummy and a disco ball. We choose in advance which of them appear at your event.
+
+Q: Does my face stay mine?
+A: That is the aim: the costume changes, and it is still you. So far we have tried it on one person, the man in the clips, so at the demo we check how it looks with your face too. It works best up close, about 1.2 to 1.5 metres from the screen, with soft light on the face.
+
+Q: Can we book it for a children's Purim party?
+A: Yes, with the parents' consent. We have not tried it with children yet, so a demo comes first: we check the height of the screen and the camera, and choose costumes that suit the age.
+
+Q: Can the mirror stand in a mall for the whole week of Purim?
+A: We can plan for it, and everyone who walks by sees on the screen whoever is in front of the mirror. It has not run for hours on end yet, so we test it in your space in a long run before opening.
+
+Q: Does the mirror film people or save pictures?
+A: The camera picture is shown on the screen and not saved, and the mirror does not recognise who you are. Today the picture is sent to a remote computer only to be drawn, and we tell you in advance where it is. A clip to keep is a separate extra, only for people who ask.
+
+Q: How much does a Purim costume mirror cost?
+A: DepthLab does not publish prices. The price depends on the running time, the screen, the place and any costume made for you. Send the date, the place and the number of people and you will get a quote.
+
+Q: When should we fix a date?
+A: Early. Purim events fall on just a few days, and a costume made for you needs time for testing.
+
+## Interactive AI installations
+URL: https://depth-lab.com/ai-installations/
+
+In a regular interactive installation shapes and colours are designed in advance, and your movement changes them. In an AI installation the system sees whoever stands in front of it and redraws them and the room about 25 times a second, with a delay of about a second. So each visitor sees themselves inside the picture.
+
+### Four forms of AI installation
+- Mirror: A portrait screen. Visitors see themselves in a costume or as another character, and change it with a hand.
+- Wall: A wide picture in which the room turns into a sea, clouds or gold, with the visitor inside it. It can be planned for an LED wall or projection.
+- Effects from the hands: Gold dripping from the fingers, sparks, lightning and smoke that follow the body. Raise a hand, and they rise with it.
+- Room: Projection on several walls, light and depth sensors, with AI as part of the picture. Built around the place. In the picture: a room we designed, with prepared content and no AI.
+
+### What to ask before you order an AI installation
+- Does it run all day without an operator?: We have not run it for hours on end yet, so we test it in your space in a long run before opening. The VIP rooms we designed do run every day without an operator, but they play prepared content, not AI.
+- What happens to visitors' pictures?: The camera picture is shown and not saved, and the system does not recognise who is in front of it. Today the picture is sent to a remote computer only to be drawn, and we tell you in advance where it is.
+- Where does the processing run?: In the cloud today, over a stable internet line. A computer in your building can also be planned, so that the pictures stay there. We have not run the system that way yet.
+- Who changes the content?: We do. Worlds and costumes are built from a description and pictures, and change with the season or the exhibition.
+- What happens when something breaks?: You write to Zori, who built the system. Response times, a spare computer and upkeep are agreed in the quote, before the installation.
+- How many visitors at once?: One person at a time. For a whole group, an installation with projection and depth sensors fits better, and we build those too.
+
+### From the idea to the installation
+1. Site survey: We measure, check light, power and the flow of visitors, and choose a screen or projection.
+2. Live demo: You see the system at work, with a real person in front of the camera, before deciding on content.
+3. Building the world: Worlds and costumes for your subject, tested in front of a camera.
+4. Installation and handover: Setup, calibration and training for the staff.
+
+The system is new and works on a screen in our studio. We are looking for its first permanent place: a museum, a visitor centre, a mall or an entertainment venue.
+
+Q: What is an AI art installation?
+A: A work that stands in a space and uses AI to make a picture in real time, from whoever is in front of it. A camera or a sensor sees the person, a model draws a new picture, and it is shown on a screen, an LED wall or in projection.
+
+Q: How is it different from a regular interactive installation?
+A: In a regular one shapes and colours are designed in advance, and movement changes them. In an AI installation the picture itself is made at that moment, so it includes the visitor, their clothes and their movement.
+
+Q: Does it suit a museum or a visitor centre?
+A: Yes, when the world belongs to the subject: a sea, a desert, characters from a story. We have not tried it with children yet, so we check that at the demo. Keep in mind that an AI draws the picture, so it is not the right tool for exact historical detail. For that, content prepared in advance is better.
+
+Q: Can it use a projector or an LED wall we already have?
+A: Usually yes. In the survey we check the size, the brightness, the height and where the camera can go.
+
+Q: What about accessibility?
+A: There is no need to touch the screen, but choosing a costume takes raising a hand. Tell us in advance what the venue's accessibility adviser requires, and we will plan the height and the way of choosing around it.
+
+Q: How much does an AI installation cost?
+A: DepthLab does not publish prices. The price depends on the place, the screen or projectors, the content and the service after installation. After a survey, or a few photos of the place, you will get a quote.
+
+## Live AI visuals for shows and concerts
+URL: https://depth-lab.com/ai-live-visuals/
+
+Most AI visuals at concerts are clips that were made in advance. Here the picture is made in real time: the camera sees who is on stage, and the AI redraws them inside a world chosen for the track. Today it works in our studio, and it has not been on a stage yet. At the show, VJ Zori Baazov will run it as a layer in the set.
+
+### What the AI does to movement
+Filmed at our place, one person and one camera.
+
+### What suits a stage
+- Hands and dance: Wide, clear movement. The AI adds gold, smoke, sparks or lightning to the body.
+- One person in frame: A singer, a dancer or a player. Today the system is built for one person at a time.
+- Short parts: An intro, a breakdown or a drop. The rest of the time there are prepared visuals, or visuals that react to the sound.
+- The delay as an effect: The picture arrives about a second after the movement, like an echo of the body. It does not suit a close-up of lips.
+
+### What to prepare before the show
+1. Camera: A clean angle on one person, with nothing in the way.
+2. Light: Light on the body. In the dark the camera slows down and the picture is less steady.
+3. A world for each track: Chosen and tried in advance, on footage from a rehearsal.
+4. Internet: Today the processing runs in the cloud, so the venue needs a stable line.
+5. Backup: For every part with AI we also prepare a regular clip, in case the line drops.
+6. Rehearsal: We try it on the stage itself, with its black background and the show's light.
+
+### Prepared visuals or real-time AI?
+- What you see: Clips made in advance: A world made before the show; Real-time AI: Whoever is on stage, in real time
+- Link to the music: Clips made in advance: Exact, with timecode; Real-time AI: Follows the body, about a second late
+- Picture quality: Clips made in advance: Sharp, at the screen's resolution; Real-time AI: Less sharp
+- When it fits: Clips made in advance: For most of the set; Real-time AI: For the parts where you want the artist on the screen
+
+Both can live in the same set.
+
+We are looking for its first show: an artist, a dancer or a director who wants to try.
+
+Q: What are real-time AI visuals?
+A: Visuals that are made from what the camera sees on stage. Instead of playing a finished clip, an AI model redraws every camera picture, and the result is on the screen about a second after the movement.
+
+Q: Are they synced to the music?
+A: The AI follows movement, not sound. The sync comes from the set: the VJ brings the layer up and down on the beat, next to visuals that react to the sound or are locked to timecode.
+
+Q: Does it work with a DJ behind a booth?
+A: We have not tried it yet. The camera has to see the body and the hands with no gear in the way. Send a photo of the booth, and we will tell you whether there is an angle worth trying.
+
+Q: Can the camera point at the crowd?
+A: At one person who stands alone, close to it, yes. At a crowd or a dance floor, no: the system is built for one person at a time.
+
+Q: Can we book only a VJ and regular visuals?
+A: Yes, that is most of DepthLab's work: visuals for shows, timecode sync and live operation. Real-time AI is a layer we add when it suits the track.
+
+Q: How much do AI visuals for a show cost?
+A: DepthLab does not publish prices. The price depends on the length of the set, how much content is made for it, the equipment and the number of rehearsals. Send a track, a date and a photo of the stage.
+
 ## Custom projects
 
 These aren't all the services. For much more, like custom AI agents, building control systems, permanent installations and space design, you're welcome to get in touch too.
@@ -494,7 +751,7 @@ Zori Baazov of DepthLab made the content, mapped it to the rooms and set up the 
 URL: https://depth-lab.com/work/real-time-ai-mirror/
 DepthLab · 2026 · Development: real-time system, hand menu, costumes and worlds
 
-DepthLab's real-time AI mirror: you stand in front of the screen and see yourself moving, in a costume or in another world, at about 25 pictures a second on one GPU. The first version ran at about 5 FPS. Today you change costumes with a wave of the hand, and the mirror is offered for permanent installation and for events.
+DepthLab's real-time AI mirror: you stand in front of the screen and see yourself moving, in a costume or in another world, at about 25 pictures a second. The first version ran at about 5 FPS. Today you change costumes with a wave of the hand, and the mirror is offered for permanent installation and for events.
 
 - Type: Interactive mirror with real-time AI
 - Role: Zori Baazov (DepthLab): real-time system, hand menu, costumes and worlds
@@ -505,13 +762,13 @@ DepthLab's real-time AI mirror: you stand in front of the screen and see yoursel
 Video AI models need minutes to render a clip, and a mirror needs a new picture all the time. The first version ran at about 5 FPS and looked like a slideshow. After changing the model and working on every step along the way, it now runs at about 25 on one GPU.
 
 ### The face
-Whenever a costume touched the head, the model drew somebody else. So the drama moved to the shoulders, the wings and the collar, and the face stayed uncovered. Up close you recognise the person in front of the mirror. From far away the face still changes, and that is what we are working on now.
+Whenever a costume touched the head, the model drew somebody else. So the drama moved to the shoulders, the wings and the collar, and the face stayed uncovered. Then we added a second pass: a small model, on a graphics card of its own, redraws only the head from the camera. In the four costume clips in the gallery it was done after the filming, and since then it also runs in real time in our studio. So far we have tried it with one person.
 
 ### The hand
 The AI picture arrives about a second late, and a menu that lags behind the hand feels broken. So while you choose, the screen shows the camera itself, and the costumes move together with your hand.
 
 ### What the gallery shows
-Continuous recordings from the studio: the same man in the same room, with costumes and worlds that change. The last clips are from the earlier version, where a living-room floor turns into a beach.
+Continuous recordings from the studio: the same man in the same room, with costumes and worlds that change.
 
 ## Daskal Live Show: Timecode Visuals
 URL: https://depth-lab.com/work/daskal-live-show/
@@ -694,19 +951,19 @@ Q: אפשר להזמין מראת AI לאירוע חד־פעמי?
 A: כן. לכנס, להשקה, למסיבת פורים או לאירוע פרטי אנחנו מגיעים, מקימים, מפעילים ומפרקים. שלחו את התאריך, המקום ומספר האורחים.
 
 Q: מה קורה עם הצילום של מי שעומד מול המראה?
-A: זו מראה חיה: תמונת המצלמה מוצגת על המסך ולא נשמרת, והמראה לא מזהה מי אתם. מי שלא רוצה להופיע פשוט לא נעמד מולה. כשהעיבוד רץ בענן, התמונה נשלחת למחשב מרוחק רק כדי לצייר אותה, ואנחנו אומרים מראש איפה הוא. סרטון למזכרת הוא תוספת נפרדת, רק למי שמבקש.
+A: זו מראה חיה: תמונת המצלמה מוצגת על המסך ולא נשמרת, והמראה לא מזהה מי אתם. מי שלא רוצה להופיע פשוט לא נעמד מולה. היום התמונה נשלחת למחשב מרוחק רק כדי לצייר אותה, ואנחנו אומרים מראש איפה הוא. סרטון למזכרת הוא תוספת נפרדת, רק למי שמבקש.
 
 Q: המראה צריכה אינטרנט?
-A: כשהעיבוד רץ בענן, כן, וצריך חיבור יציב. להתקנת קבע אפשר להפעיל אותה על מחשב שעומד אצלכם, ואז העיבוד נשאר במבנה.
+A: כן, קו יציב: היום העיבוד רץ בענן. להתקנת קבע אפשר לתכנן גם מחשב שעומד אצלכם, כדי שהתמונות יישארו במבנה. ככה עוד לא הרצנו את המראה.
 
 Q: כמה אנשים יכולים להשתתף?
-A: המראה בנויה לאדם אחד בכל פעם. אם כל אחד עומד מולה כדקה, אלה בערך 50 אנשים בשעה, כולל ההחלפות. מי שמחכה רואה הכול על המסך.
+A: המראה בנויה לאדם אחד בכל פעם. אם כל אחד עומד מולה כדקה, אלה 30 עד 50 אנשים בשעה לפי חישוב, כולל ההחלפות. מי שמחכה רואה הכול על המסך.
 
 Q: אפשר תחפושות או עולם של המותג שלנו?
 A: כן. בונים תחפושת או עולם לפי תיאור ותמונות, ומנסים אותם על המראה לפני האירוע או ההתקנה.
 
 Q: המראה מתאימה לילדים?
-A: ילדים משתתפים באישור ההורים. בוחרים מראש אילו תחפושות יופיעו בתפריט, לפי הגיל והאופי של המקום, ולפני אירוע עם הרבה ילדים בודקים יחד את הגובה של המסך ושל המצלמה.
+A: כן, באישור ההורים. ילדים עוד לא עמדו מול המראה, ולכן קודם עושים הדגמה: בודקים את הגובה של המסך ושל המצלמה, ובוחרים תחפושות שמתאימות לגיל ולמקום.
 
 Q: אפשר להשתמש במסך או בקיר לד שכבר יש לנו?
 A: לרוב כן. המראה עובדת לאורך ולרוחב. צריך לבדוק את גודל המסך, את הגובה שלו ואיפה אפשר לשים את המצלמה.
@@ -997,6 +1254,265 @@ A: שלחו את פריסת המסכים או המקרנים עם הרזולוצ
 Q: כמה עולה תוכן מותאם?
 A: DepthLab לא מפרסם מחירים. העלות תלויה במספר העבודות ובאורך שלהן, בגודל הקנבס, בכמות עבודת התלת־מימד או ה־AI ובמספר הגרסאות שהחלל צריך.
 
+## AI בזמן אמת לאירועים, למיצגים ולהופעות
+URL: https://depth-lab.com/he/real-time-ai/
+
+AI בזמן אמת הוא וידאו שנוצר בזמן שמסתכלים עליו. אין קליפ מוכן ואין המתנה לרינדור: המערכת מקבלת תמונה מהמצלמה ומציירת אותה מחדש, כ־25 פעמים בשנייה. אותו אדם ואותה תנועה, בתחפושת, עם זהב שנוטף מהידיים או בתוך עולם אחר. על המערכת הזאת בנויים כמה שירותים של DepthLab.
+
+### מה אפשר להזמין
+- מראת AI: מסך אנכי שמלביש את מי שעומד מולו. מחליפים תחפושת בתנועת יד. להתקנת קבע ולאירועים.
+- AI לאירועים: כנס, השקה, חתונה או בת מצווה: איזו אטרקציית AI מתאימה למה, ומה צריך להכין באולם.
+- מראת תחפושות לפורים: 22 תחפושות בלי להחליף בגדים, למסיבות עובדים, לקניונים ולמועדונים.
+- מיצגי AI אינטראקטיביים: מראת AI, קיר או חדר שמגיבים למי שנכנס. למוזיאונים, לקניונים ולמותגים.
+- ויז׳ואלס AI להופעות: המצלמה רואה אמן או רקדנית, וה־AI מצייר אותם מחדש על המסך הגדול.
+
+### פילטר, סרטון AI ו־AI בזמן אמת: מה ההבדל?
+- מתי נוצרת התמונה: פילטר בטלפון: באותו רגע; סרטון AI: מראש, לפני שמציגים; AI בזמן אמת: באותו רגע, בדיליי של כשנייה
+- מה משתנה: פילטר בטלפון: שכבה על הפנים; סרטון AI: הכול; AI בזמן אמת: הבגדים או כל החדר
+- מגיב לתנועה שלכם: פילטר בטלפון: כן; סרטון AI: לא; AI בזמן אמת: כן
+- שימוש עיקרי: פילטר בטלפון: סטורי; סרטון AI: קליפ, פרסומת, תוכן למסך; AI בזמן אמת: מראת AI, מיצג, אירוע והופעה
+
+### המערכת בקצרה
+- קצב: כ־25 תמונות בשנייה
+- דיליי: כשנייה אחת
+- משתתפים: אדם אחד בכל פעם
+- איפה רץ העיבוד: היום בענן
+- מוכן להפעלה: 22 תחפושות ו־19 עולמות
+- פורמט: לאורך ולרוחב
+- תמונת המצלמה: מוצגת ולא נשמרת
+- עולם משלכם: נבנה לפי תיאור ותמונות
+
+המערכת חדשה ועובדת אצלנו בסטודיו. עכשיו אנחנו מחפשים לה את האירוע הראשון, את המקום הקבוע הראשון ואת הבמה הראשונה.
+
+Q: מה זה AI בזמן אמת?
+A: בינה מלאכותית שיוצרת את התמונה בזמן שמסתכלים עליה, לפי מה שהמצלמה רואה באותו רגע. כשמרימים יד, גם הדמות על המסך מרימה יד, בדיליי של כשנייה. זה שונה מסרטון AI, שנוצר פעם אחת ואז רק מתנגן.
+
+Q: אפשר לקבל עולם בצבעים ובנושא של המותג שלנו?
+A: כן. עולם או תחפושת נבנים לפי תיאור ותמונות, ומנסים אותם מול מצלמה לפני האירוע או ההתקנה.
+
+Q: מה המגבלות של AI בזמן אמת?
+A: המערכת עובדת עם אדם אחד בכל פעם, יש דיליי קבוע של כשנייה, והתמונה פחות חדה מסרטון מוכן. את המסך, המרחק והאור מתכננים בהתאם, ומראים הדגמה חיה לפני שסוגרים.
+
+Q: צריך אינטרנט?
+A: כן, קו יציב: היום העיבוד רץ בענן. אפשר לתכנן גם מחשב שעומד אצלכם, אבל ככה עוד לא הרצנו את המערכת.
+
+Q: מי בונה ומפעיל את זה?
+A: זורי באזוב, שהקים את DepthLab בתל אביב. הוא VJ שמקים גם חדרים אימרסיביים, מיפוי וידאו ומיצבי לד, ופיתח את מראת ה־AI. מי שבונה את המערכת הוא גם מי שמגיע אליכם.
+
+## עמדת AI לאירועים, בזמן אמת
+URL: https://depth-lab.com/he/ai-for-events/
+
+רוב עמדות ה־AI לאירועים מצלמות תמונה ומחזירות אותה אחרי כמה שניות. אצלנו האורח רואה את עצמו על המסך תוך שנייה, זז בתחפושת או בתוך עולם אחר. מי שמחכה בתור רואה הכול, אז גם התור הוא חלק מהאירוע.
+
+### מה רואים על המסך
+בכל הסרטונים עומד מול המצלמה אותו אדם, בבגדים הרגילים שלו. את התחפושות ואת העולמות ציירה המערכת. צולם אצלנו בסטודיו. בסרטונים עם התחפושות המערכת ציירה את הפנים פעם נוספת אחרי הצילום. מאז זה רץ אצלנו גם בזמן אמת, עם אותו אדם.
+
+### איזו אטרקציית AI מתאימה לאירוע שלכם?
+- עמדת צילום AI: מה האורחים מקבלים: תמונה ערוכה: הדפסה, מגנט או קובץ לטלפון; מתי זה מתאים: כשכל אורח צריך לצאת עם מזכרת ביד
+- סרטון AI שמכינים מראש: מה האורחים מקבלים: קליפ אחד שמקרינים לכולם; מתי זה מתאים: לרגע אחד: כניסה, ברכה או פתיחה
+- מראת AI בזמן אמת: מה האורחים מקבלים: רואים את עצמם זזים, ומחליפים דמות בתנועת יד; מתי זה מתאים: כשרוצים שאנשים יעצרו, ישחקו ויסתכלו
+- AI על הבמה: מה האורחים מקבלים: מי שעל הבמה מצויר מחדש על המסך הגדול; מתי זה מתאים: להופעה, לריקוד או לקטע אחד מתוך הערב
+
+מראה וסרטונים למסך אנחנו עושים. AI על הבמה עובד אצלנו בסטודיו, ועל במה הוא עוד לא עלה. עמדת צילום עם הדפסה אין אצלנו, ולפעמים היא הבחירה הנכונה.
+
+### אטרקציות לאירועי חברה, לבת מצווה, לבר מצווה ולחתונה
+- אירועי חברה: תחפושות או עולם בצבעים ובנושא של המותג. אחד עומד מול המסך, וכל השאר מסתכלים.
+- כנסים ותערוכות: מסך עם אדם שזז בתוכו מושך מבטים אל הביתן. אפשר לבנות עולם סביב המוצר.
+- השקות: העולם שעל המסך נבנה סביב הקמפיין, ואפשר להחליף אותו לאורך הערב.
+- בר ובת מצווה: בוחרים דמות עם היד, וכולם רואים אותה על המסך. קודם עושים הדגמה, באישור ההורים.
+- חתונות: פינה בקבלת הפנים, עם אור רך ומסך שכולם רואים.
+- מראת תחפושות לפורים: למסיבות עובדים, לקניונים ולמועדונים.
+
+### שש שאלות לכל ספק של אטרקציות AI לאירועים
+- כמה זמן עובר עד שהאורח רואה תוצאה?: כשנייה. משם התמונה רצה ברצף, כ־25 בשנייה, ותמיד כשנייה אחרי התנועה.
+- כמה אורחים עוברים בשעה?: 30 עד 50 לפי חישוב, כולל ההחלפות: אדם אחד בכל פעם, כדקה לכל אחד. באירוע של 200 אורחים זה שליש עד חצי מהם בשעתיים, והשאר רואים על המסך.
+- מה קורה לתמונות של האורחים?: תמונת המצלמה מוצגת ולא נשמרת. היום התמונה נשלחת למחשב מרוחק רק כדי לצייר אותה, ואנחנו אומרים מראש איפה הוא.
+- מה צריך באולם?: שקע רגיל, אור רך על הפנים, קיר פנוי מאחור, כ־1.2 עד 1.5 מטר בין האורח למסך, וקו אינטרנט יציב. את הקו בודקים לפני האירוע.
+- אפשר לראות מראש איך זה עובד?: כן. מתחילים מהדגמה חיה, עם אדם אמיתי מול המצלמה.
+- מה כלול?: הקמה, הפעלה ופירוק, בכל הארץ. המסך שלנו או שלכם.
+
+המראה חדשה. היא עובדת אצלנו בסטודיו, ובאירוע עם קהל היא עוד לא הייתה. לכן מתחילים מהדגמה חיה, ואתם מחליטים אחרי שראיתם.
+
+Q: מה זו אטרקציית AI לאירוע?
+A: עמדה שבה מצלמה רואה את האורח, ובינה מלאכותית מציירת אותו מחדש: תמונה ערוכה, ציור, סרטון או וידאו שזז איתו על המסך. ההבדל הגדול הוא אם האורח מחכה לתוצאה או רואה אותה נוצרת מול העיניים.
+
+Q: עמדת צילום AI לאירועים עם מגנטים, או מראת AI: מה לבחור?
+A: עמדת צילום נותנת תמונה אחת למזכרת. מראת AI מציגה את האורח בתנועה, בזמן אמת, והוא מחליף תחפושת כמה פעמים שהוא רוצה. אם מגנט לכל אורח הוא הדבר החשוב, עדיפה עמדת צילום.
+
+Q: האורחים מקבלים תמונות או סרטון AI מהאירוע?
+A: הכול קורה על המסך, ואפשר לצלם אותו בטלפון. סרטון קצר למזכרת הוא תוספת שמתכננים מראש, ומקליטים רק את מי שמבקש.
+
+Q: עמדת AI מתאימה לבת מצווה או לבר מצווה?
+A: כן, באישור ההורים. ילדים עוד לא עמדו מול המראה, ולכן קודם עושים הדגמה: בודקים את הגובה של המסך ושל המצלמה, ובוחרים תחפושות שמתאימות לגיל.
+
+Q: כמה זמן מראש כדאי להזמין?
+A: ברגע שיש תאריך ומקום. 22 תחפושות ו־19 עולמות כבר מוכנים, ואיתם צריך רק לבדוק את המקום ואת קו האינטרנט. תחפושת או עולם שנבנים במיוחד צריכים זמן לניסוי, אז אותם עדיף לא להשאיר לשבוע האחרון.
+
+Q: כמה עולה אטרקציית AI לאירוע?
+A: DepthLab לא מפרסם מחירים. המחיר תלוי במשך הפעילות, במסך, במקום ובתוכן שנבנה במיוחד. שלחו תאריך, מקום ומספר אורחים ותקבלו הצעה.
+
+## מראת תחפושות AI לפורים
+URL: https://depth-lab.com/he/purim/
+
+לא כולם באים למסיבת פורים בתחפושת, וכמעט אף אחד לא מחליף אותה באמצע הערב. מול המראה מחליפים כמה שרוצים: מניחים יד על הקולב שמופיע ליד הפנים, בוחרים, והתחפושת עליכם וזזה איתכם, בדיליי של כשנייה.
+
+### אותו אדם, שש תחפושות
+הוא עומד מול המצלמה בבגדים הרגילים שלו, ואת התחפושות ציירה המראה. צולם אצלנו בסטודיו. בסרטונים עם התחפושות המערכת ציירה את הפנים פעם נוספת אחרי הצילום. מאז זה רץ אצלנו גם בזמן אמת, עם אותו אדם.
+
+### ארבעה רעיונות למסיבת פורים לעובדים
+- בכניסה: מי שהגיע בלי תחפושת בוחר אחת על המסך, וכבר יש על מה לדבר.
+- תחרות תחפושות: כל מתמודד בוחר דמות עם היד, והקהל מחליט במחיאות כפיים.
+- ליד הדי־ג׳יי: מסך גדול, וכל הרחבה רואה את מי שעומד מולו.
+- תחפושת ממותגת: דמות בצבעים ובנושא שלכם, שנבנית ונבדקת לפני הערב.
+
+### למי זה מתאים
+- מסיבת פורים לעובדים
+- קניונים ומתחמי בילוי בשבוע של פורים
+- מועדונים, ברים ומסיבות גדולות
+- אירועי עירייה ומרכזים קהילתיים
+- מסיבות פרטיות
+
+### מהפנייה ועד המסיבה
+1. תאריך ומקום: כתבו מתי, איפה וכמה אנשים. בודקים איפה המסך יעמוד ואם יש קו אינטרנט יציב.
+2. בוחרים תחפושות: אילו תחפושות יופיעו, לפי הקהל, ואם בונים אחת במיוחד.
+3. מנסים מראש: קובעים הדגמה חיה ורואים את התחפושות לפני האירוע.
+4. באירוע עצמו: אנחנו מקימים, מפעילים ומפרקים.
+
+### מה צריך במקום
+- מרחק מהמסך: כ־1.2 עד 1.5 מטר
+- משתתפים: אדם אחד בכל פעם, 30 עד 50 בשעה לפי חישוב
+- תאורה ורקע: אור רך על הפנים, וקיר פנוי מאחור
+- מסך: שלנו או שלכם, לאורך או לרוחב
+- חשמל ואינטרנט: שקע רגיל וקו יציב
+- בחירת תחפושת: בתנועת יד, בלי לגעת במסך
+
+המראה חדשה. היא עובדת אצלנו בסטודיו, ובאירוע עם קהל היא עוד לא הייתה. לכן מתחילים מהדגמה חיה, ואתם מחליטים אחרי שראיתם.
+
+Q: איזו הפעלה לפורים מתאימה למבוגרים שבאים בלי תחפושת?
+A: כזו שנותנת להם תחפושת כבר בכניסה. מול מראת התחפושות כל אחד בוחר דמות בתנועת יד, רואה אותה זזה איתו ומפנה מקום לבא אחריו. אין מה להביא ואין מה להחזיר.
+
+Q: זו עמדת צילום לפורים?
+A: לא בדיוק. עמדת צילום נותנת תמונה או מגנט. כאן רואים את עצמכם זזים בתחפושת על מסך שכולם רואים, ואפשר לצלם אותו בטלפון.
+
+Q: אילו תחפושות יש?
+A: 22 תחפושות מוכנות, ביניהן דרקון, מלאך שחור, סמוראי, ערפד, עורב, רוח היער, הוורד האפל, מלך העצמות, מומיה וכדור דיסקו. בוחרים מראש אילו מהן יופיעו באירוע.
+
+Q: הפנים נשארות שלי?
+A: זו המטרה: התחפושת מתחלפת, ועדיין רואים שזה אתם. עד עכשיו ניסינו את זה עם אדם אחד, זה שבסרטונים, ולכן בהדגמה בודקים איך זה נראה גם עם הפנים שלכם. הכי טוב לעמוד קרוב, כ־1.2 עד 1.5 מטר מהמסך, עם אור רך על הפנים.
+
+Q: אפשר להזמין את המראה למסיבת פורים של ילדים?
+A: כן, באישור ההורים. ילדים עוד לא עמדו מול המראה, ולכן קודם עושים הדגמה: בודקים את הגובה של המסך ושל המצלמה, ובוחרים תחפושות שמתאימות לגיל.
+
+Q: אפשר להעמיד את המראה בקניון לכל השבוע של פורים?
+A: אפשר לתכנן את זה, וכל מי שעובר רואה על המסך את מי שעומד מול המראה. עוד לא הפעלנו אותה שעות ברצף, ולכן בודקים אותה אצלכם לאורך זמן לפני שפותחים לקהל.
+
+Q: המראה מצלמת או שומרת תמונות?
+A: תמונת המצלמה מוצגת על המסך ולא נשמרת, והמראה לא מזהה מי אתם. היום התמונה נשלחת למחשב מרוחק רק כדי לצייר אותה, ואנחנו אומרים מראש איפה הוא. סרטון למזכרת הוא תוספת נפרדת, רק למי שמבקש.
+
+Q: כמה עולה מראת תחפושות לפורים?
+A: DepthLab לא מפרסם מחירים. המחיר תלוי במשך הפעילות, במסך, במקום ובתחפושת שנבנית במיוחד. שלחו תאריך, מקום ומספר אנשים ותקבלו הצעה.
+
+Q: מתי כדאי לסגור תאריך?
+A: מוקדם. האירועים של פורים מתרכזים בימים ספורים, ותחפושת שנבנית במיוחד צריכה זמן לניסוי.
+
+## מיצגי AI ומיצבים אינטראקטיביים
+URL: https://depth-lab.com/he/ai-installations/
+
+במיצג אינטראקטיבי רגיל מתכננים מראש צורות וצבעים, והתנועה שלכם משנה אותם. במיצג AI המערכת רואה את מי שעומד מולה ומציירת אותו ואת החדר מחדש, כ־25 פעמים בשנייה, בדיליי של כשנייה. לכן כל מבקר רואה את עצמו בתוך התמונה.
+
+### ארבע צורות של מיצג AI
+- מראת AI: מסך אנכי. המבקר רואה את עצמו בתחפושת או כדמות אחרת, ומחליף אותה בתנועת יד.
+- קיר: תמונה לרוחב שבה החדר הופך לים, לעננים או לזהב, והמבקר בתוכו. אפשר לתכנן אותה לקיר לד או להקרנה.
+- אפקטים שיוצאים מהידיים: זהב שנוטף מהאצבעות, ניצוצות, ברקים ועשן שהולכים אחרי הגוף. מרימים יד, והם עולים איתה.
+- חדר: הקרנה על כמה קירות, תאורה וחיישני עומק, ו־AI כחלק מהתמונה. נבנה לפי המקום. בתמונה: חדר שעיצבנו, עם תוכן מוכן ובלי AI.
+
+### מה לשאול לפני שמזמינים מיצג AI
+- המיצג עובד כל היום בלי מפעיל?: עוד לא הפעלנו אותו שעות ברצף, ולכן בודקים אותו אצלכם לאורך זמן לפני הפתיחה. חדרי ה־VIP שעיצבנו פועלים כל יום בלי מפעיל, אבל שם רץ תוכן מוכן ולא AI.
+- מה קורה לתמונות של המבקרים?: תמונת המצלמה מוצגת ולא נשמרת, והמערכת לא מזהה מי עומד מולה. היום התמונה נשלחת למחשב מרוחק רק כדי לצייר אותה, ואנחנו אומרים מראש איפה הוא.
+- איפה רץ העיבוד?: היום בענן, עם קו אינטרנט יציב. אפשר לתכנן גם מחשב שעומד אצלכם, כדי שהתמונות יישארו במבנה. ככה עוד לא הרצנו את המערכת.
+- מי מחליף את התוכן?: אנחנו. עולמות ותחפושות נבנים לפי תיאור ותמונות, ומתחלפים לפי עונה או תערוכה.
+- מה קורה כשיש תקלה?: פונים לזורי, שבנה את המערכת. על זמני תגובה, מחשב חלופי ותחזוקה מסכמים כבר בהצעה, לפני ההתקנה.
+- כמה מבקרים במקביל?: אדם אחד בכל פעם. לקבוצה שלמה מתאים מיצג עם הקרנה וחיישני עומק, וגם אותו אנחנו בונים.
+
+### מהרעיון ועד ההתקנה
+1. סקר במקום: מודדים, בודקים אור, חשמל וזרימת קהל, ובוחרים מסך או הקרנה.
+2. הדגמה חיה: רואים את המערכת בפעולה, עם אדם אמיתי מול המצלמה, לפני שמחליטים על תוכן.
+3. בניית העולם: עולמות ותחפושות לפי הנושא שלכם, שנבדקים מול מצלמה.
+4. התקנה ומסירה: הקמה, כיול והדרכה לצוות.
+
+המערכת חדשה ועובדת אצלנו בסטודיו על מסך. אנחנו מחפשים לה את המקום הקבוע הראשון: מוזיאון, מרכז מבקרים, קניון או מתחם בילוי.
+
+Q: מה זה מיצג AI?
+A: עבודה שמוצבת במוזיאון, בקניון או בתערוכה ומשתמשת בבינה מלאכותית כדי ליצור תמונה בזמן אמת, לפי מי שנמצא מולה. מצלמה או חיישן קולטים את האדם, מודל AI מצייר תמונה חדשה, והיא מוצגת על מסך, על קיר לד או בהקרנה.
+
+Q: מה ההבדל בין מיצג AI למיצג אינטראקטיבי רגיל?
+A: במיצג רגיל מתכננים מראש צורות וצבעים, והתנועה משנה אותם. במיצג AI התמונה עצמה נוצרת באותו רגע, ולכן היא כוללת את המבקר, את הבגדים שלו ואת התנועה שלו.
+
+Q: אומרים מיצג או מיצב?
+A: באמנות נהוג להבדיל: מיצב הוא עבודה שעומדת בחלל, ומיצג הוא אמנות שמבצעים מול קהל. ביום־יום רבים כותבים מיצג לשני הדברים. כאן הכוונה למיצב AI: עבודה שעומדת בחלל ומגיבה למי שנכנס.
+
+Q: מיצג AI מתאים למוזיאון או למרכז מבקרים?
+A: כן, כשהעולם קשור לנושא, למשל ים, מדבר או דמויות מסיפור. ילדים עוד לא עמדו מול המערכת, ולכן בודקים את זה בהדגמה. כדאי לזכור שהתמונה מצוירת על ידי AI, ולכן היא לא מתאימה להצגת פרטים היסטוריים מדויקים. לזה עדיף תוכן שמכינים מראש.
+
+Q: אפשר להשתמש במקרן או בקיר לד שכבר יש לנו?
+A: לרוב כן. בודקים בסקר את הגודל, הבהירות, הגובה ואיפה אפשר לשים את המצלמה.
+
+Q: ומה לגבי נגישות?
+A: אין צורך לגעת במסך, אבל כדי לבחור תחפושת מרימים יד. ספרו לנו מראש מה יועץ הנגישות של המקום דורש, ונתכנן לפי זה את הגובה ואת דרך הבחירה.
+
+Q: כמה עולה מיצג AI?
+A: DepthLab לא מפרסם מחירים. המחיר תלוי במקום, במסך או במקרנים, בתוכן ובשירות אחרי ההתקנה. אחרי סקר או כמה תמונות של המקום תקבלו הצעה.
+
+## ויזואלים להופעות, עם AI בזמן אמת
+URL: https://depth-lab.com/he/ai-live-visuals/
+
+רוב הוויז׳ואלים שנעשים ב־AI להופעות הם קליפים שהוכנו מראש. כאן התמונה נוצרת בזמן אמת: המצלמה רואה את מי שעל הבמה, וה־AI מצייר אותו מחדש בתוך עולם שנבחר לפי השיר. היום זה עובד אצלנו בסטודיו, ועל במה זה עוד לא עלה. בהופעה ה־VJ זורי באזוב יפעיל את זה כעוד שכבה בתוך הסט.
+
+### מה ה־AI עושה לתנועה
+צולם אצלנו, אדם אחד מול מצלמה אחת.
+
+### מה מתאים לבמה
+- ידיים וריקוד: תנועה רחבה וברורה. ה־AI מוסיף לגוף זהב, עשן, ניצוצות או ברקים.
+- אדם אחד בפריים: סולן, רקדנית או נגן. המערכת בנויה היום לאדם אחד בכל פעם.
+- קטעים קצרים: אינטרו, ברייקדאון או דרופ. בשאר הזמן רצים ויז׳ואלים מוכנים או כאלה שמגיבים לסאונד.
+- הדיליי כאפקט: התמונה מגיעה כשנייה אחרי התנועה, כמו הד של הגוף. לקלוז־אפ על שפתיים זה לא מתאים.
+
+### מה מכינים לפני המופע
+1. מצלמה: זווית נקייה על אדם אחד, בלי שמשהו מסתיר אותו.
+2. אור: אור על הגוף. בחושך המצלמה מאטה, והתמונה פחות יציבה.
+3. עולם לכל שיר: בוחרים ומנסים מראש, על צילום מהחזרה.
+4. אינטרנט: היום העיבוד רץ בענן, ולכן צריך קו יציב ליד הבמה.
+5. גיבוי: לכל קטע עם AI מכינים גם קליפ רגיל, למקרה שהקו נופל.
+6. חזרה: מנסים על הבמה עצמה, עם הרקע השחור והאור של המופע.
+
+### ויז׳ואלים מוכנים מול AI בזמן אמת
+- מה רואים: קליפים שהוכנו מראש: עולם שנוצר לפני המופע; AI בזמן אמת: את מי שעל הבמה, בזמן אמת
+- קשר למוזיקה: קליפים שהוכנו מראש: מדויק, עם טיים־קוד; AI בזמן אמת: הולך אחרי הגוף, בדיליי של כשנייה
+- איכות התמונה: קליפים שהוכנו מראש: חדה, ברזולוציה של המסך; AI בזמן אמת: פחות חדה
+- מתי זה מתאים: קליפים שהוכנו מראש: ברוב הסט; AI בזמן אמת: בקטעים שבהם רוצים את האמן על המסך
+
+את שניהם אפשר לשלב באותו סט.
+
+אנחנו מחפשים את המופע הראשון: אמן, רקדנית או במאית שרוצים לנסות.
+
+Q: מה זה ויז׳ואלס AI בזמן אמת?
+A: ויז׳ואלים שנוצרים לפי מה שהמצלמה רואה על הבמה. במקום לנגן קליפ מוכן, מודל AI מצייר מחדש כל תמונה מהמצלמה, והתוצאה עולה על המסך כשנייה אחרי התנועה.
+
+Q: זה מסונכרן למוזיקה?
+A: ה־AI מגיב לתנועה, לא לסאונד. הסנכרון מגיע מהסט: ה־VJ מעלה ומוריד את השכבה על הביט, ולצידה רצים ויז׳ואלים שמגיבים לסאונד או מסונכרנים בטיים־קוד.
+
+Q: זה עובד עם די־ג׳יי שעומד מאחורי עמדה?
+A: עוד לא ניסינו. המצלמה צריכה לראות את הגוף ואת הידיים בלי שהציוד מסתיר. שלחו תמונה של העמדה, ונגיד לכם אם יש זווית שאפשר לנסות.
+
+Q: אפשר לכוון את המצלמה לקהל?
+A: לאדם אחד שעומד לבד, קרוב למצלמה, כן. לקהל או לרחבה לא: המערכת בנויה לאדם אחד בכל פעם.
+
+Q: אפשר להזמין רק VJ וויזואלים רגילים להופעה?
+A: כן, זה רוב העבודה של DepthLab: ויז׳ואלים להופעות, סנכרון בטיים־קוד והפעלה חיה. ה־AI בזמן אמת הוא שכבה שמוסיפים בשירים שהיא מתאימה להם.
+
+Q: כמה עולים ויזואלים להופעה עם AI?
+A: DepthLab לא מפרסם מחירים. המחיר תלוי באורך הסט, בכמות התוכן שנוצר במיוחד, בציוד ובמספר החזרות. שלחו שיר, תאריך ותמונה של הבמה.
+
 ## פרויקטים בהתאמה אישית
 
 אלה לא כל השירותים. לעוד הרבה דברים, כמו התאמת סוכני AI, בניית מערכות הפעלה, התקנות קבע ועיצוב חללים, מוזמנים לפנות גם כן.
@@ -1143,7 +1659,7 @@ DepthLab, סטודיו מתל אביב, עיצב שלושה חדרי VIP אימ�
 URL: https://depth-lab.com/he/work/real-time-ai-mirror/
 DepthLab · 2026 · פיתוח: מערכת בזמן אמת, תפריט יד, תחפושות ועולמות
 
-מראת AI בזמן אמת של DepthLab: עומדים מול המסך ורואים את עצמכם זזים, בתחפושת או בעולם אחר, בכ־25 תמונות בשנייה על כרטיס גרפי אחד. הגרסה הראשונה רצה בכ־5 FPS. היום מחליפים בה תחפושת בתנועת יד, והיא מוצעת להתקנת קבע ולאירועים.
+מראת AI בזמן אמת של DepthLab: עומדים מול המסך ורואים את עצמכם זזים, בתחפושת או בעולם אחר, בכ־25 תמונות בשנייה. הגרסה הראשונה רצה בכ־5 FPS. היום מחליפים בה תחפושת בתנועת יד, והיא מוצעת להתקנת קבע ולאירועים.
 
 - סוג: מראה אינטראקטיבית עם AI בזמן אמת
 - תפקיד: זורי באזוב (DepthLab): מערכת בזמן אמת, תפריט יד, תחפושות ועולמות
@@ -1154,13 +1670,13 @@ DepthLab · 2026 · פיתוח: מערכת בזמן אמת, תפריט יד, ת�
 מודלים של וידאו AI צריכים כמה דקות כדי לרנדר קליפ, ומראה צריכה תמונה חדשה כל הזמן. הגרסה הראשונה רצה בכ־5 FPS ונראתה כמו מצגת. אחרי החלפת מודל ועבודה על כל שלב בדרך, היא רצה היום בכ־25 על כרטיס גרפי אחד.
 
 ### הפנים
-כשתחפושת נגעה בראש, המודל צייר מישהו אחר. לכן הדרמה עברה לכתפיים, לכנפיים ולצווארון, והפנים נשארו חשופות. מקרוב מזהים את מי שעומד מול המראה. מרחוק הפנים עוד משתנות, ועל זה אנחנו עובדים עכשיו.
+כשתחפושת נגעה בראש, המודל צייר מישהו אחר. לכן הדרמה עברה לכתפיים, לכנפיים ולצווארון, והפנים נשארו חשופות. אחרי זה הוספנו מעבר שני: מודל קטן, על כרטיס גרפי משלו, מצייר שוב רק את הראש לפי המצלמה. בארבע התחפושות שבגלריה הוא נעשה אחרי הצילום, ומאז הוא רץ אצלנו גם בזמן אמת. בינתיים ניסינו אותו עם אדם אחד.
 
 ### היד
 התמונה מה־AI מגיעה באיחור של כשנייה, ותפריט שמפגר אחרי היד מרגיש שבור. לכן בזמן הבחירה המסך מציג את המצלמה עצמה, והתחפושות זזות יחד עם היד.
 
 ### מה רואים בגלריה
-צילום רציף מהסטודיו: אותו אדם, אותו חדר, תחפושות ועולמות שמתחלפים. בסוף הגלריה נמצאים גם קליפים מהגרסה הקודמת, שבה רצפת הסלון הופכת לחוף ים.
+צילום רציף מהסטודיו: אותו אדם, אותו חדר, תחפושות ועולמות שמתחלפים.
 
 ## המופע החי של Daskal: ויז׳ואלים בטיים־קוד
 URL: https://depth-lab.com/he/work/daskal-live-show/
